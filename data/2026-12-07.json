@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-07",
+ "format": "daily_deep",
+ "articles": [
+  {
+   "id": "2026-12-07-australia-asia-electrification",
+   "region": "해외",
+   "target_country": "AU",
+   "category": "경제지리학",
+   "title": "아시아의 석탄·가스 고객국이 전기화를 서두르면 호주는 무엇을 잃을까요?",
+   "journal": "The Guardian · 2026-12-06",
+   "researchers": "Petra Stock",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+    "date": "2026-12-06",
+    "language": "en",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "Australia lags behind Asian trading partners in electrification, report finds",
+    "author": "Petra Stock",
+    "date_kind": "published"
+   },
+   "summary": "WWF 호주 분석에 따르면 호주산 LNG의 96% 이상과 발전용 석탄의 85%를 사 가는 아시아 9개국은 2010년 이후 전기 의존도를 2.5~13.9% 높였지만 호주는 0.7%에 그쳤습니다(Stock, 2026). 2025년 상반기에는 인도의 가스 발전과 중국의 LNG 수입이 줄었다는 분석도 나왔습니다(Barnard, 2025).",
+   "body": [
+    {
+     "h": "중국·일본·한국 등 9개 고객국과 호주의 전기화 속도",
+     "p": "WWF 호주가 새로 낸 분석에 따르면 호주의 주요 화석연료 고객 9개국인 중국·일본·한국·인도·베트남·대만·싱가포르·태국·필리핀은 2010년 이후 다른 에너지에 견준 전기 의존도를 2.5~13.9% 높였지만, 호주는 0.7%에 그쳤습니다. 전기화는 가정·기기·차량·산업이 화석연료를 직접 태우는 대신 전기로 움직이게 바꾸는 일입니다. 에너지효율위원회의 루크 멘젤 대표는 호주와 세계에서 쓰는 에너지의 4분의 3 이상이 여전히 석탄·가스·휘발유·항공유를 직접 태우는 데서 나오고 전기 소비는 약 23%라고 말했습니다(Stock, 2026). 수입 화석연료에 기대던 아시아의 고객국들이 전기 비중을 먼저 늘리고, 화석연료를 파는 호주는 제자리에 가깝다는 점에서 두 쪽의 속도가 갈립니다."
+    },
+    {
+     "h": "LNG 96%, 발전용 석탄 85%를 사 가는 고객",
+     "p": "호주의 석탄·가스 수출은 이번 회계연도에 1450억 달러, 국내총생산의 약 5%를 벌 것으로 예상되고, 보고서가 살핀 9개국은 호주가 배로 실어 보낸 LNG의 96% 이상, 발전용 석탄의 85%, 제철용 석탄의 75% 이상을 사 갔습니다(Stock, 2026). 이 고객 가운데 두 나라에서는 이미 수요 변화가 나타났다는 분석도 있습니다. 마이클 바너드는 2025년 상반기 인도의 가스 발전이 전년보다 3분의 1가량 줄고, 같은 시기 중국의 LNG 수입이 약 20% 줄어든 반면 중국의 국내 가스 생산과 러시아산 파이프라인 수입은 늘었다고 썼습니다(Barnard, 2025). 호주 수출의 대부분이 같은 아시아 고객에게 몰려 있어, 이들 나라의 연료 선택이 바뀌면 그 변화가 호주의 수출 소득으로 곧장 이어지는 구조입니다."
+    },
+    {
+     "h": "액체연료 97%를 수입하는 호주의 가계",
+     "p": "보고서는 호주가 경유·휘발유·항공유 같은 액체연료의 97%를 수입하고, 이란 전쟁으로 연료 가격이 치솟아 생활물가까지 끌어올렸다고 짚었습니다. 정부 규제기관인 호주에너지시장위원회는 가스 기기 교체, 태양광·배터리 설치처럼 가정의 전기화를 지원하면 평균 에너지 요금을 26% 줄이고 전기 의존도를 11% 높일 수 있다고 밝혔습니다. 전기화 캠페인 ‘일렉트리파이 나우’의 애나 프리먼은 아시아가 서구보다 다섯 배 빠르게 전기화하고 있으며, 값싸진 태양광·배터리·전기 이륜·삼륜차와 도시 대기질 개선 조치가 그 계기였다고 말했습니다(Stock, 2026). WWF 호주 보고서는 호주산 LNG의 96%, 발전용 석탄의 85%를 사 가는 아시아 9개국이 호주보다 빠르게 전기화하고 있어, 청정 수출 산업을 키우지 못한 채 화석연료 수요가 예상보다 빨리 줄면 이번 회계연도 1450억 달러로 예상되는 석탄·가스 수출 소득이 흔들리고, 액체연료의 97%를 수입하는 호주 가계는 유가 충격에 계속 노출된다고 봅니다."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "호주",
+    "전기화",
+    "LNG",
+    "석탄 수출",
+    "아시아",
+    "에너지 전환"
+   ],
+   "curriculum": [
+    {
+     "code": "10통사2-05-02",
+     "gloss": "에너지 소비와 기후변화 대응"
+    }
+   ],
+   "geo": {
+    "lat": -25.27,
+    "lon": 133.78,
+    "label": "호주"
+   },
+   "topic_key": "australia-fossil-exports-asia-electrification",
+   "references": [
+    {
+     "id": "o-gd",
+     "author": "Petra Stock",
+     "date": "2026-12-06",
+     "title": "Australia lags behind Asian trading partners in electrification, report finds",
+     "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+     "kind": "news",
+     "short_label": "Stock, 2026",
+     "apa": "Stock, P. (2026, December 6). Australia lags behind Asian trading partners in electrification, report finds. The Guardian."
+    },
+    {
+     "id": "o-re",
+     "author": "Michael Barnard",
+     "date": "2025-09-25",
+     "title": "When Asia says no to LNG: The shrinking markets that could leave Australian cargoes stranded",
+     "url": "https://reneweconomy.com.au/when-asia-says-no-to-lng-the-shrinking-markets-that-could-leave-australian-cargoes-stranded/",
+     "kind": "news",
+     "short_label": "Barnard, 2025",
+     "apa": "Barnard, M. (2025, September 25). When Asia says no to LNG: The shrinking markets that could leave Australian cargoes stranded. RenewEconomy."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-border-peace-zone-pact",
+   "region": "국내",
+   "target_country": "KR",
+   "category": "지역지리학",
+   "title": "강화에서 고성까지, 접경 17개 시군을 위해 인천·경기·강원은 무엇을 함께 요구했을까요?",
+   "journal": "한겨레 · 2026-12-04",
+   "researchers": "이승욱",
+   "source": {
+    "name": "한겨레",
+    "url": "https://www.hani.co.kr/arti/area/capital/1290556.html",
+    "date": "2026-12-04",
+    "language": "ko",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "인천·경기·강원, 접경지 발전 손잡았다…‘동서평화고속도로·특구’ 공동 대응",
+    "author": "이승욱",
+    "date_kind": "updated"
+   },
+   "summary": "인천시·경기도·강원도는 12월 4일 접경지역 17개 시군을 위한 업무협약을 맺고, 강화~고성 211km 동서평화고속도로 조기 건설과 평화경제특구 지정에 함께 대응하기로 했습니다(이승욱, 2026). 강원도는 다섯 접경 군 면적의 48%가 군사 규제 구역이라며 보상을 요구했고(Ham, 2026), 세 시·도는 중첩 규제 완화와 확성기 소음 피해 지원 확대를 건의했습니다(서플, 2026).",
+   "body": [
+    {
+     "h": "강화~고성 211km 고속도로와 파주·고성 특구 후보",
+     "p": "인천시와 경기도, 강원도는 12월 4일 국회의원회관에서 ‘평화지대 상생발전 업무협약’을 맺고, 70여 년 동안 국가 안보를 위해 규제를 감내해 온 접경지역의 교통·경제·관광 여건을 함께 바꾸자고 약속했습니다. 동서평화고속도로는 인천 강화에서 강원 고성까지 211km를 잇는 계획으로 제2차 고속도로 건설계획에 반영돼 있고, 인천시는 출발점을 영종도 인천국제공항까지 늘리자고 주장합니다. 평화경제특구 1차 후보지로는 경기 파주시와 강원 고성군이 선정돼 심의를 받고 있습니다(이승욱, 2026). 경기도는 협약 대상이 접경지역 17개 시군(경기 8·인천 2·강원 7)이라고 밝혔고, 인천국제공항에서 경기북부를 거쳐 강원 고성까지 약 249km인 ‘동서평화물류고속도로’를 제3차 고속도로 건설계획에 반영해 달라고 건의하기로 했습니다(서플, 2026). 강화에서 출발하면 211km, 인천공항에서 출발하면 약 249km로, 두 거리는 고속도로의 서쪽 끝을 어디로 잡느냐에서 갈립니다."
+    },
+    {
+     "h": "철원·화천·양구·인제·고성 면적의 48%",
+     "p": "강원도는 철원·화천·양구·인제·고성 다섯 접경 군 면적의 48%가 군사 규제 구역으로 묶여 주민들이 수십 년 동안 재산권과 이동의 자유를 제한받아 왔다며, 특별한 희생에 맞는 특별한 보상을 요구했습니다(Ham, 2026). 추미애 경기도지사는 “안보상 불가피하게 유지해야 하는 규제가 있다면 그에 상응하는 국가 지원이 이뤄져야 한다”고 말했습니다. 세 시·도는 군사시설 보호구역·수도권 규제 같은 중첩 규제를 완화하고, 북한 확성기 소음 피해 지원을 방음시설 설치 같은 예방 대책까지 넓혀 달라고 건의했습니다(서플, 2026). 2010년 이후 접경지역 군사시설보호구역을 살핀 연구에서도 지방자치단체와 주민들은 군사 규제로 지역 낙후가 깊어졌다며 정부와 군에 불만이 높았고, 지역사회는 보호구역 축소·조정과 규제에 상응한 정부 지원을 계속 요구해 왔습니다(한국부동산학회, 2017). 규제를 풀거나 규제만큼 지원하라는 요구는 이번 공동건의문에서도 그대로 이어집니다."
+    },
+    {
+     "h": "인천공항·인천항으로 이어질 수출길",
+     "p": "박찬대 인천시장은 동서평화 물류고속도로가 건설돼 세 지역이 연결되면 경기 북부와 강원의 기업들이 인천공항과 인천항을 통해 더 편리하게 수출하고 각 지역의 관광자원도 연계할 수 있다고 말했습니다. 세 시·도는 서해 접경 섬과 비무장지대를 잇는 광역 관광벨트, 평화지대 태양광 같은 주민참여형 재생에너지 사업, 접경지역 농·축·수산물 우선 사용도 함께 추진하고, 통일부에 낸 공동건의문에는 대북 확성기 소음 피해 주민 지원 확대와 서해 섬 접근성 개선을 담았습니다(이승욱, 2026). 강원도는 포천~철원 고속도로를 포함한 동서 10번 고속도로 축을 앞당겨 접경지역의 교통 접근성을 높이겠다고 밝혔습니다(Ham, 2026). 인천·경기·강원은 70여 년 동안 안보 규제를 감내해 온 접경지역에 강화~고성 동서평화고속도로를 앞당겨 짓고 평화경제특구를 지정하며, 군사시설 보호구역 같은 중첩 규제를 풀고 대북 확성기 소음 피해 지원을 넓혀 달라고 정부에 함께 요구했습니다."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "접경지역",
+    "동서평화고속도로",
+    "평화경제특구",
+    "군사시설 보호구역",
+    "강화",
+    "고성"
+   ],
+   "curriculum": [],
+   "geo": {
+    "lat": 37.75,
+    "lon": 126.95,
+    "label": "인천 강화~강원 고성 접경지역"
+   },
+   "topic_key": "border-peace-zone-pact-expressway-special-zone",
+   "references": [
+    {
+     "id": "k-hani",
+     "author": "이승욱",
+     "date": "2026-12-04",
+     "title": "인천·경기·강원, 접경지 발전 손잡았다…‘동서평화고속도로·특구’ 공동 대응",
+     "url": "https://www.hani.co.kr/arti/area/capital/1290556.html",
+     "kind": "news",
+     "short_label": "이승욱, 2026",
+     "apa": "이승욱. (2026, 12월 4일). 인천·경기·강원, 접경지 발전 손잡았다…‘동서평화고속도로·특구’ 공동 대응. 한겨레."
+    },
+    {
+     "id": "k-supple",
+     "author": "서플",
+     "date": "2026-12-04",
+     "title": "서해에서 동해까지…추미애·박찬대·우상호, 접경지 '평화의 길' 그린다",
+     "url": "https://supple.kr/news/cmx8b3t7s71htqv7iianpx1zt",
+     "kind": "news",
+     "short_label": "서플, 2026",
+     "apa": "서플. (2026, 12월 4일). 서해에서 동해까지…추미애·박찬대·우상호, 접경지 '평화의 길' 그린다. 서플."
+    },
+    {
+     "id": "k-herald",
+     "author": "Ham Young-hun",
+     "date": "2026-12-04",
+     "title": "Gangwon, Gyeonggi and Incheon unite to push for border-area deregulation, highway links",
+     "url": "https://biz.heraldcorp.com/article/10958664",
+     "kind": "news",
+     "short_label": "Ham, 2026",
+     "apa": "Ham, Y. (2026, December 4). Gangwon, Gyeonggi and Incheon unite to push for border-area deregulation, highway links. The Korea Herald."
+    },
+    {
+     "id": "k-paper",
+     "author": "한국부동산학회",
+     "date": "2017-12-07",
+     "title": "접경지역 군사규제의 개선방안에 관한 연구",
+     "url": "https://scholar.kyobobook.co.kr/article/detail/4010026108466",
+     "kind": "research",
+     "short_label": "한국부동산학회, 2017",
+     "apa": "한국부동산학회. (2017). 접경지역 군사규제의 개선방안에 관한 연구. 부동산학보, 71, 202-216."
+    }
+   ]
+  }
+ ]
+}
