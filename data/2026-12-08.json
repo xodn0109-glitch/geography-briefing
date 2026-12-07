@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-08",
+ "format": "daily_deep",
+ "articles": [
+  {
+   "id": "2026-12-08-brazil-segregation-map",
+   "region": "해외",
+   "target_country": "BR",
+   "category": "도시지리학",
+   "title": "흑인이 다수인 브라질 도시에서 백인과 흑인은 어디에 따로 살까요?",
+   "journal": "The Guardian · 2026-12-07",
+   "researchers": "Tiago Rogero",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+    "date": "2026-12-07",
+    "language": "en",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+    "author": "Tiago Rogero",
+    "date_kind": "published"
+   },
+   "summary": "브라질의 새 무료 플랫폼 「분리 지도」는 2022년 인구조사 자료로 모든 도시를 몇 블록 단위까지 나눠 인종 구성을 보여 줍니다. 리우데자네이루 코파카바나에서는 흑인 비율이 20%가 안 되는 해변 블록과 80%가 흑인인 파벨라가 몇 미터 사이에 있고, 백인은 기반시설이 좋은 중심 동네에, 흑인은 외곽과 파벨라에 산다고 연구자는 말했습니다(Rogero, 2026). 인구의 84%가 흑인인 살바도르 대도시권은 74개 대도시권 가운데 분리 지수가 가장 높았습니다(Prado, 2026).",
+   "body": [
+    {
+     "h": "코파카바나 해변 블록과 파우앙-파우앙지뉴 파벨라",
+     "p": "작가 바르바라 카리니(39)는 리우데자네이루에서 가장 비싼 동네 가운데 하나인 코파카바나 해변이 내려다보이는 집에 살고, 20가구가 사는 건물에서 흑인 가족은 카리니네를 포함해 둘뿐입니다. 리우 인구의 54%, 브라질 인구의 56%가 아프리카계지만 카리니가 사는 블록에서 흑인은 20%가 안 되고, 몇 미터 떨어진 언덕의 파우앙-파우앙지뉴 파벨라에서는 주민의 80%가 흑인입니다. 이 수치는 2022년 인구조사 미시자료로 브라질의 모든 도시를 작은 거리 단위까지 나눠 인종 분리를 처음 지도로 나타낸 무료 온라인 플랫폼에서 나왔습니다(Rogero, 2026). 아프로-세브라프가 만든 이 「분리 지도」는 5570개 시와 74개 대도시권의 지표를 담았고, 주소나 동네를 검색하면 도시에서 보통 몇 블록 크기인 인구조사 구역 단위로 인종 구성을 볼 수 있습니다(Prado, 2026). 도시 전체로는 흑인이 다수인 리우에서도 몇 블록 단위로 나눠 보면 같은 해변 동네가 흑인 20% 미만과 80%로 나뉩니다."
+    },
+    {
+     "h": "병원·학교·일자리와 가까운 중심가",
+     "p": "플랫폼을 만든 세브라프 인종연구센터의 후리 파스 연구원은 백인은 병원·학교·교통 같은 공공 기반시설이 낫고 일자리에 가까운 중심 동네에 살고, 흑인은 외곽과 파벨라에 산다고 말했습니다. 아프로-세브라프의 이전 연구에서는 코로나19 유행 동안 상파울루에서 흑인이 전문 진료 병원까지 가는 데 백인보다 한 시간 반이 더 걸렸습니다(Rogero, 2026). 니테로이와 비토리아에서는 해안을 따라 늘어선 백인 다수의 부유한 동네 바로 옆 언덕과 비탈에 주로 흑인이 삽니다(Prado, 2026). 2010년과 2022년 인구조사로 벨루오리존치를 분석한 연구에서도 흑인 인구는 여전히 도심에서 멀리, 도시 가장자리에 더 몰려 살았습니다(Gonçalves & Strauch, 2025). 2010년과 2022년 브라질 대도시권의 하수도 보급을 비교한 연구는 보급률이 전반적으로 나아졌지만 인종 간 격차가 분석한 모든 변수에서 뚜렷하게 남았다고 밝혔습니다(Misse Filho, 2025). 브라질 도시에서 백인은 병원·학교·교통과 일자리가 가까운 중심 동네와 해안의 부촌에 모여 살고, 흑인은 외곽과 파벨라, 언덕 비탈에 모여 삽니다."
+    },
+    {
+     "h": "흑인이 84%인 살바도르의 백인 동네",
+     "p": "전국으로 넓히면 브라질 인구의 56%가 흑인(프레투와 파르두)인데, 백인이 사는 인구조사 구역에서 흑인 주민은 평균 44%이고 흑인이 사는 구역에서는 65%로 21%포인트 차이가 납니다. 74개 대도시권 가운데 분리 지수(V)가 가장 높은 곳은 인구의 84%가 흑인인 살바도르 대도시권으로, 백인은 평균 백인 비율 27%인 구역에 살아 대도시권 전체의 백인 비율 약 16%의 1.7배입니다. 인구 10만 명 이상 319개 시의 상이 지수(D)에서는 흑인이 약 56%인 미나스제라이스주 노바리마가 0.383으로 1위였습니다(Prado, 2026). 파스는 브라질에 미국 남부나 남아프리카공화국 같은 분리법이 없었지만 실제로는 분리가 있다고 보고, 카리니는 그 기원을 1888년에야 아메리카에서 마지막으로 노예제를 폐지한 역사와 폐지 뒤 흑인을 외곽으로 밀어낸 국가에서 찾습니다(Rogero, 2026). 흑인 비율이 84%인 대도시권과 약 56%인 시가 각각 분리 순위 맨 위에 있어, 백인이 따로 모여 사는 모습은 흑인이 소수인 도시에만 있는 일이 아닙니다."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "인종 분리",
+    "거주지 분리",
+    "파벨라",
+    "리우데자네이루",
+    "살바도르",
+    "인구조사"
+   ],
+   "curriculum": [
+    {
+     "code": "10통사2-02-03",
+     "gloss": "사회·공간 불평등과 정의로운 사회"
+    }
+   ],
+   "geo": {
+    "lat": -22.97,
+    "lon": -43.19,
+    "label": "브라질 리우데자네이루 코파카바나"
+   },
+   "topic_key": "brazil-racial-segregation-map-census-2022",
+   "references": [
+    {
+     "id": "o-gd",
+     "author": "Tiago Rogero",
+     "date": "2026-12-07",
+     "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+     "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+     "kind": "news",
+     "short_label": "Rogero, 2026",
+     "apa": "Rogero, T. (2026, December 7). ‘Black people are on the outskirts’: map project reveals racial segregation in Brazil. The Guardian."
+    },
+    {
+     "id": "o-tribuna",
+     "author": "Fábio Prado",
+     "date": "2026-12-03",
+     "title": "Mapa da Segregação permite consultar a distribuição racial de bairros e cidades do Brasil, inclusive em Goiás",
+     "url": "https://tribunadoplanalto.com.br/mapa-da-segregacao-permite-consultar-a-distribuicao-racial-de-bairros-e-cidades-do-brasil-inclusive-em-goias/",
+     "kind": "news",
+     "short_label": "Prado, 2026",
+     "apa": "Prado, F. (2026, dezembro 3). Mapa da Segregação permite consultar a distribuição racial de bairros e cidades do Brasil, inclusive em Goiás. Tribuna do Planalto."
+    },
+    {
+     "id": "o-bh",
+     "author": "Ana Paula Vasconcelos Gonçalves; Julia Celia Mercedes Strauch",
+     "date": "2025-04-06",
+     "title": "Segregação racial em Belo Horizonte: o que mudou em mais de uma década?",
+     "url": "https://www.scielo.br/j/cm/a/QyZjWQDsDQMPh7MLysrSgvf/?lang=en",
+     "kind": "research",
+     "short_label": "Gonçalves & Strauch, 2025",
+     "apa": "Gonçalves, A. P. V., & Strauch, J. C. M. (2025). Segregação racial em Belo Horizonte: o que mudou em mais de uma década? Cadernos Metrópole."
+    },
+    {
+     "id": "o-sewer",
+     "author": "Michel Misse Filho",
+     "date": "2025-04-09",
+     "title": "Desigualdades raciais no acesso a esgotamento sanitário em regiões metropolitanas brasileiras",
+     "url": "https://www.scielo.br/j/cm/a/7STpfYskv3PWqQ6Z7dQZQVS/?lang=en",
+     "kind": "research",
+     "short_label": "Misse Filho, 2025",
+     "apa": "Misse Filho, M. (2025). Desigualdades raciais no acesso a esgotamento sanitário em regiões metropolitanas brasileiras. Cadernos Metrópole."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-jangseong-datacenter-village",
+   "region": "국내",
+   "target_country": "KR",
+   "category": "경제지리학",
+   "title": "100m 앞에 데이터센터가 들어설 장성 신기촌마을은 어디서 갈라졌을까요?",
+   "journal": "한겨레 · 2026-12-07",
+   "researchers": "기민도",
+   "source": {
+    "name": "한겨레",
+    "url": "https://www.hani.co.kr/arti/area/honam/1290949.html",
+    "date": "2026-12-07",
+    "language": "ko",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "맞고소·노인회장 탄핵 이어 ‘보상금 1천만원’ 논란…데이터센터에 쪼개진 마을",
+    "author": "기민도",
+    "date_kind": "published"
+   },
+   "summary": "장성군 황룡면 신기촌마을은 100m 떨어진 곳에 지어질 200㎿ 데이터센터를 두고 11월 15일 투표에서 45가구 가운데 38가구가 찬성했고, 50가구가 시행사 발전기금에서 1천만 원씩 받았습니다. 반대하는 쪽은 큰돈 때문에 소음·열섬 같은 부작용을 논의하지 못했다고 주장하고, 현 이장과 전임 이장단은 맞고소를 했습니다(기민도, 2026). 건축법에서 데이터센터는 주민 의견 수렴 없이 허가를 받을 수 있는 방송통신시설입니다(김은성, 2026).",
+   "body": [
+    {
+     "h": "45가구 투표와 가구당 1천만 원",
+     "p": "전남광주시 장성군 황룡면 신기촌마을은 100m 떨어진 곳에 지어질 200㎿ 규모 데이터센터 때문에 쪼개지고 있습니다. 지난달 15일 마을 회의의 찬반 투표에서 참여한 45가구 가운데 38가구가 찬성하고 7가구가 반대했고, 찬성으로 결론이 나자 50가구가 1천만 원씩 받았습니다. 이 돈은 시행사가 발전기금으로 내놓은 5억 원에서 나왔습니다. 데이터센터에 반대하는 이장현 피해 지역 대책위원회 위원장은 시골 어르신들에게 1천만 원은 아주 큰돈이어서 데이터센터를 잘 모르는 상황에서 찬성한 것이라고 주장합니다. 반대하는 쪽은 소음과 열섬 효과 같은 부작용을 충분히 논의하지 못한 채 투표가 진행됐다고 봅니다(기민도, 2026). 밀양 765kV 송전탑 갈등에서는 한전이 그간 엄격히 금지했던 개별 보상금을 지급해 주민 합의를 빠르게 늘렸지만, 갈등의 축이 주민들 사이로 옮겨지면서 마을공동체가 분열됐습니다(김우창·윤순진, 2018). 신기촌마을의 발전기금 5억 원도 50가구에 1천만 원씩 나뉘었고, 반대하는 쪽은 바로 그 돈을 문제 삼고 있습니다."
+    },
+    {
+     "h": "현 이장과 전임 이장단의 맞고소",
+     "p": "마을 안 다툼은 고소로 번졌습니다. 8월에 이장이 된 ㄴ씨는 10월 초 전임 이장단 6명을 과거 마을 운영과 관련해 경찰에 고소했고, 고소당한 ㄷ 전 노인회장은 명예훼손 등의 혐의로 맞고소했습니다. 전임 이장단은 자신들은 200㎿ 데이터센터 추진에 적극 협조하지 않았지만 현 이장은 협력하고 있다고 주장합니다. 10월 하순 이장 탄핵과 노인회장 탄핵 투표가 동시에 열려 ㄴ 이장은 직을 지켰고 ㄷ 노인회장은 탄핵됐습니다. 최근에는 시행사가 기존 부지 약 1만7천 평 옆의 1만3천 평을 더 사들여 5층으로 계획한 건물의 층수를 낮추려 하는데, 여기에 이장 땅 일부가 들어간다는 소문이 돌고 있습니다. 장성군 관계자는 5층 건물 때문에 마을이 그늘지고 눈이 녹지 않으며 경관을 해친다는 민원이 있어 부지를 늘리려는 것이지 이장 땅을 사 주려는 것이 아니라고 했습니다(기민도, 2026). 장성 신기촌마을은 시행사가 낸 발전기금 5억 원을 50가구가 1천만 원씩 나눠 받은 뒤 찬성한 38가구와 소음·열섬을 걱정하며 반대한 쪽으로 갈라졌고, 현 이장과 그가 데이터센터에 협력한다고 주장하는 전임 이장단은 서로 고소했습니다."
+    },
+    {
+     "h": "황룡면 월평리에 들어설 220㎿",
+     "p": "장성 AI 데이터센터는 황룡면 월평리 일원 5만7967㎡ 부지에 200㎿ 규모로 짓는 사업으로 총사업비가 2조2000억 원이고, 인근에는 3440㎡ 부지에 10㎿ 건물 2개 동을 짓는 황룡면 AI 데이터센터도 추진되고 있습니다. 일부 주민은 전자파와 소음, 진동을 걱정하고, 장성군은 2월 주민설명회를 열었습니다(강성명, 2026). 200㎿ 시설은 2027년 완공을 목표로 하며, 2025년 12월 남면에서 착공한 26㎿ 장성 파인데이터센터보다 8배가량 큽니다(임형주, 2026). 신기촌마을 옆 200㎿ 데이터센터는 전남광주시 도시계획심의위원회에서 심의를 받고 있고, 허가가 나면 6월에 다른 시행사가 건축 허가를 받은 10㎿ 2개 동을 포함해 마을 주변에 모두 220㎿ 규모의 데이터센터가 들어섭니다. 같은 시행사는 무안군 오룡지구 아파트 250m 앞에 200㎿ 데이터센터를 지으려다 주민 반발로 건축 허가를 받지 못하고 있습니다(기민도, 2026). 아파트에서 250m 떨어진 무안 부지에서는 허가가 멈춘 같은 규모의 시설이, 장성에서는 50가구 마을에서 100m 떨어진 자리에서 심의를 받고 있습니다."
+    },
+    {
+     "h": "주민 의견 수렴 없이 나는 건축 허가",
+     "p": "장성군은 도시계획 심의를 통과하면 건축 허가를 내준다는 입장입니다(기민도, 2026). 현행 건축법에서 데이터센터는 방송통신시설로 분류돼 환경영향평가나 주민 의견 수렴 없이 일정 요건만 갖추면 지자체의 건립 허가를 받습니다. 소음과 열섬현상, 식수 오염, 부동산 가치 하락은 세계 각국에서 확인됐지만 데이터센터가 지역 일자리를 만든다는 효과는 아직 입증되지 못했습니다(김은성, 2026). 2026년 6월 제정돼 2027년 3월 10일부터 시행되는 인공지능 데이터센터 특별법은 국가와 지자체가 주변 주민의 의견을 수렴할 기준과 절차를 마련할 수 있게 하고, 사업자가 지역사회 기여사업을 추진할 수 있도록 했습니다. 한국데이터센터연합회 집계로는 전력 수급 문제와 주민 수용성 부족 등으로 2024년에만 국내 데이터센터 8개 사업이 지연되거나 취소됐습니다(한정호, 2026). 신기촌마을의 찬반 투표와 1천만 원은 마을 회의와 시행사의 발전기금으로 정해졌고, 허가 여부는 도시계획 심의 결과에 달려 있습니다."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "데이터센터",
+    "장성",
+    "황룡면",
+    "발전기금",
+    "주민 갈등",
+    "입지"
+   ],
+   "curriculum": [
+    {
+     "code": "9사(지리)12-02",
+     "gloss": "개발과 보존의 글로컬 환경 이슈"
+    }
+   ],
+   "geo": {
+    "lat": 35.29,
+    "lon": 126.76,
+    "label": "전남광주시 장성군 황룡면 신기촌마을"
+   },
+   "topic_key": "jangseong-hwangryong-datacenter-village-compensation-split",
+   "references": [
+    {
+     "id": "k-hani",
+     "author": "기민도",
+     "date": "2026-12-07",
+     "title": "맞고소·노인회장 탄핵 이어 ‘보상금 1천만원’ 논란…데이터센터에 쪼개진 마을",
+     "url": "https://www.hani.co.kr/arti/area/honam/1290949.html",
+     "kind": "news",
+     "short_label": "기민도, 2026",
+     "apa": "기민도. (2026, 12월 7일). 맞고소·노인회장 탄핵 이어 ‘보상금 1천만원’ 논란…데이터센터에 쪼개진 마을. 한겨레."
+    },
+    {
+     "id": "k-kpi",
+     "author": "강성명",
+     "date": "2026-06-15",
+     "title": "김한종 장성군수, 군정 복귀 첫 보고는 AI 데이터센터…\"주민 소통이 우선\"",
+     "url": "https://kpinews.kr/newsView/1065596970200507",
+     "kind": "news",
+     "short_label": "강성명, 2026",
+     "apa": "강성명. (2026, 6월 15일). 김한종 장성군수, 군정 복귀 첫 보고는 AI 데이터센터…\"주민 소통이 우선\". KPI뉴스."
+    },
+    {
+     "id": "k-twig",
+     "author": "임형주",
+     "date": "2026-01-20",
+     "title": "전남 장성군에 2조 2000억 규모 ‘AI 데이터센터’ 조성",
+     "url": "https://www.twig24.com/news/local_govern/news_local/2026/01/20/20260120500076",
+     "kind": "news",
+     "short_label": "임형주, 2026",
+     "apa": "임형주. (2026, 1월 20일). 전남 장성군에 2조 2000억 규모 ‘AI 데이터센터’ 조성. 트윅."
+    },
+    {
+     "id": "k-khan",
+     "author": "김은성",
+     "date": "2026-11-04",
+     "title": "[취재 후] 데이터센터, 어디에 지어야 할까",
+     "url": "https://weekly.khan.co.kr/article/202611040600001",
+     "kind": "news",
+     "short_label": "김은성, 2026",
+     "apa": "김은성. (2026, 11월 4일). [취재 후] 데이터센터, 어디에 지어야 할까. 주간경향."
+    },
+    {
+     "id": "k-zdnet",
+     "author": "한정호",
+     "date": "2026-10-05",
+     "title": "[AI 고속도로] 데이터센터 포비아 퍼지는 미국…한국은?",
+     "url": "https://zdnet.co.kr/view/?no=20261005073404",
+     "kind": "news",
+     "short_label": "한정호, 2026",
+     "apa": "한정호. (2026, 10월 5일). [AI 고속도로] 데이터센터 포비아 퍼지는 미국…한국은?. ZDNet Korea."
+    },
+    {
+     "id": "k-paper",
+     "author": "김우창; 윤순진",
+     "date": "n.d.",
+     "title": "한전의 밀양 765kV 송전탑 건설 갈등 관리전략으로 인한 이해관계자 변화와 공동체 붕괴",
+     "url": "https://koreascience.kr/article/JAKO201832661851356.page?lang=ko",
+     "kind": "research",
+     "short_label": "김우창·윤순진, 2018",
+     "apa": "김우창, 윤순진. (2018). 한전의 밀양 765kV 송전탑 건설 갈등 관리전략으로 인한 이해관계자 변화와 공동체 붕괴. 학습자중심교과교육연구, 22(1), 171-208. https://doi.org/10.22734/ECO.22.1.201806.006"
+    }
+   ]
+  }
+ ]
+}
