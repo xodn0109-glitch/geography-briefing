@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-10",
+ "format": "daily_deep",
+ "articles": [
+  {
+   "id": "2026-12-10-iran-gas-shutdown-north",
+   "region": "해외",
+   "target_country": "IR",
+   "category": "경제지리학",
+   "title": "가스 매장량 세계 2위 이란은 왜 하루 전국 휴무를 선포했을까요?",
+   "journal": "BBC News · 2026-12-09",
+   "researchers": "Helen Davidson",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.com/news/articles/cm04w2vdw7d0o",
+    "date": "2026-12-09",
+    "language": "en",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "Iran in public shutdown over flu outbreak and gas shortages",
+    "author": "Helen Davidson",
+    "date_kind": "published"
+   },
+   "summary": "이란 정부는 수요일 하루 관공서와 공공기관을 닫고 학교·대학 수업을 온라인으로 돌리며 연료 절약과 독감 확산 차단을 이유로 들었고, 특히 북부의 가스 소비 관리를 강조했습니다. 공격으로 가스 생산이 하루 약 1억3000만㎥ 줄었지만 부족량은 그 세 배가 넘고, 정부는 철강·석유화학·시멘트 공장의 가스를 줄이고 가정에 이틀에 한 번 두 시간씩 정전을 하고 있습니다(Davidson, 2026). 국영 가스회사는 추위가 심하고 가스관 끝에 있는 북부 주를 포함해 31개 주 가운데 11개 주를 공급 부족에 취약하다고 꼽았습니다(Motamedi, 2026).",
+   "body": [
+    {
+     "h": "관공서를 닫고 수업을 온라인으로 돌린 수요일",
+     "p": "이란 정부는 수요일 하루를 공휴일로 정하고 모든 관공서와 공공기관을 닫았으며, 학교와 대학은 온라인 수업으로 바꾸게 했습니다. 군·경찰과 필수 서비스, 지정 은행만 문을 열었습니다. 파테메 모하제라니 정부 대변인은 연료를 아낄 필요와 독감 확산 차단을 이유로 들었고, 특히 북부에서 가스 소비를 관리해야 과거처럼 한겨울에 긴 공급 중단을 피할 수 있다고 말했습니다(Davidson, 2026). 이번 가을과 겨울 B형 독감으로 최소 10명이 숨졌고, 32개 주 가운데 27개 주에서 학교가 하루나 이틀 문을 닫았습니다. 휴교는 감염 고리를 끊는 동시에 가스 소비를 줄이려는 조치이기도 했습니다(Karimkhan, 2026). 한 번의 휴무로 정부는 사람들이 모이는 교실과 사무실을 비우고 그 건물의 난방 가스도 줄이려 한 것입니다."
+    },
+    {
+     "h": "전쟁으로 잃은 생산량의 세 배가 넘는 부족",
+     "p": "이란 관리들은 시설 공격으로 가스 생산이 1년 전보다 하루 약 1억3000만㎥, 약 15% 줄었다고 밝혔지만, 국영 이란가스회사는 부족량이 전쟁으로 잃은 용량의 세 배가 넘는다고 했습니다. 정부가 정하는 가스·전기 요금은 유럽 여러 나라나 이웃 나라보다 수백 배 낮아, 가정이 사용량을 줄이는 효율 개선에 투자할 이유가 사라졌습니다(Davidson, 2026). 정부는 올겨울 수요가 가장 많을 때 부족량을 하루 약 4억3000만㎥로 예상했고, 가스는 이란 에너지의 73%를 차지합니다(Motamedi, 2026). 예년의 부족량은 하루 약 3억㎥였습니다(The Nation, 2026). 전쟁 전인 2024년 12월 한파 때도 수업이 온라인으로 옮겨지고 관공서가 문을 닫았으며, 에너지 보조금으로 요금이 낮아 과소비가 늘었다는 분석이 나왔습니다(Sharifi, 2024). 네 출처 모두 겨울 가스 부족이 전쟁 전부터 있었고, 전쟁 피해가 그 위에 더해졌다고 전합니다."
+    },
+    {
+     "h": "가스관 끝자락의 북부 마잔다란·골레스탄·북호라산",
+     "p": "국영 이란가스회사는 31개 주 가운데 11개 주를 올겨울 공급 부족에 취약한 곳으로 꼽았고, 특히 마잔다란·골레스탄·북호라산 같은 북부 주를 들었습니다. 추위로 소비가 많고 가스관 끝 가까이 자리해 가스 압력 문제가 커진다는 것입니다(Motamedi, 2026). 이란의 주요 가스 매장지는 남부·남서부와 바다에 있어 북쪽으로 가스를 보내려면 넓고 강한 가스망이 필요하고, 2024년 한파 때 그레고리 브루 유라시아그룹 분석가는 특히 테헤란과 북부 주의 추위가 상황을 나쁘게 했다고 말했습니다(Sharifi, 2024). 2001년부터 2019년까지 이란 28개 주의 가구 자료를 분석한 연구에서는 난방도일이 길수록, 가스 소비가 많을수록 가구의 에너지 관련 이산화탄소 배출이 늘었고, 에너지 보조금 폐지는 배출을 줄이는 쪽으로 나타났습니다(Ata et al., 2023). 가스가 나는 남쪽과 난방 수요가 큰 추운 북쪽이 멀리 떨어져 있어, 공급이 모자라면 가스관 끝의 북부 주에서 압력 문제가 먼저 생깁니다. 정부 대변인은 휴무를 발표하며 북부의 가스 소비 관리를 따로 언급했습니다(Davidson, 2026). 이란 정부는 연료를 아끼고 독감 확산을 막는다는 이유를 들었고, 특히 가스관 끝 가까이 자리해 압력 문제가 커지는 북부에서 한겨울의 긴 공급 중단을 피하려고 관공서와 학교를 멈춰 가스 소비를 줄이려 했습니다."
+    },
+    {
+     "h": "가스가 줄어든 공장과 테헤란의 순환 정전",
+     "p": "정부는 가정 수요를 맞추려고 철강·석유화학·시멘트 산업에 대한 가스 공급을 줄였고, 발전소 공급이 줄면서 가정에는 이틀에 한 번 두 시간씩 계획 정전이 이어지고 있습니다(Davidson, 2026). 남부 에너지 생산 중심지 아살루예의 자그로스 석유화학은 국영 가스회사의 지시에 따라 메탄올 생산 설비를 멈췄고, 다비드 잘릴반드 오리엔트매터스 대표는 당국이 난방에 가스를 쓰는 가정을 우선하기 때문에 산업이 부족의 대부분을 떠안을 것이라고 말했습니다(Motamedi, 2026). 테헤란 배전회사는 하루 네 차례 두 시간씩 돌아가며 전기를 끊는 계획을 내놓았고, 경고를 받고 15분 안에 사용을 줄이지 않는 스마트계량기 고객은 원격으로 전기가 끊길 수 있습니다(The Nation, 2026). 가정 난방을 지키려고 줄인 가스는 먼저 공장과 발전소로 가는 몫에서 빠지고 있습니다. 하미드 바보르드 석유장관 대행은 5·6·14단계와 연결된 가스 처리 시설이 12월 말까지 다시 가동될 것이라고 말했습니다(The Nation, 2026)."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "이란",
+    "천연가스",
+    "휴무",
+    "마잔다란",
+    "에너지 보조금",
+    "정전"
+   ],
+   "curriculum": [
+    {
+     "code": "10통사2-05-02",
+     "gloss": "에너지 소비와 기후변화 대응"
+    }
+   ],
+   "geo": {
+    "lat": 35.69,
+    "lon": 51.39,
+    "label": "이란 테헤란"
+   },
+   "topic_key": "iran-winter-gas-shortage-public-shutdown",
+   "references": [
+    {
+     "id": "o-bbc",
+     "author": "Helen Davidson",
+     "date": "2026-12-09",
+     "title": "Iran in public shutdown over flu outbreak and gas shortages",
+     "url": "https://www.bbc.com/news/articles/cm04w2vdw7d0o",
+     "kind": "news",
+     "short_label": "Davidson, 2026",
+     "apa": "Davidson, H. (2026, December 9). Iran in public shutdown over flu outbreak and gas shortages. BBC News."
+    },
+    {
+     "id": "o-ajgas",
+     "author": "Maziar Motamedi",
+     "date": "2026-11-16",
+     "title": "Iran braces for natural gas shortages during winter energy imbalance",
+     "url": "https://www.aljazeera.com/news/2026/11/16/iran-braces-for-natural-gas-shortages-during-winter-energy-imbalance",
+     "kind": "news",
+     "short_label": "Motamedi, 2026",
+     "apa": "Motamedi, M. (2026, November 16). Iran braces for natural gas shortages during winter energy imbalance. Al Jazeera."
+    },
+    {
+     "id": "o-ajflu",
+     "author": "Fatemeh Karimkhan",
+     "date": "2026-12-05",
+     "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
+     "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites",
+     "kind": "news",
+     "short_label": "Karimkhan, 2026",
+     "apa": "Karimkhan, F. (2026, December 5). Iran’s influenza outbreak could be deadlier this winter as US siege bites. Al Jazeera."
+    },
+    {
+     "id": "o-nation",
+     "author": "The Nation",
+     "date": "2026-12-01",
+     "title": "Iran plans rolling power cuts in Tehran as winter energy crisis deepens",
+     "url": "https://www.nationthailand.com/news/world/40074129",
+     "kind": "news",
+     "short_label": "The Nation, 2026",
+     "apa": "The Nation. (2026, December 1). Iran plans rolling power cuts in Tehran as winter energy crisis deepens. The Nation Thailand."
+    },
+    {
+     "id": "o-rferl",
+     "author": "Kian Sharifi",
+     "date": "2024-12-19",
+     "title": "Cold Snap Exposes Extent Of Iran's Energy Crisis",
+     "url": "https://www.rferl.org/a/iran-gas-shortage-winter-closures/33244667.html",
+     "kind": "news",
+     "short_label": "Sharifi, 2024",
+     "apa": "Sharifi, K. (2024, December 19). Cold Snap Exposes Extent Of Iran's Energy Crisis. Radio Free Europe/Radio Liberty."
+    },
+    {
+     "id": "o-paper",
+     "author": "Behnam Ata; Parisa Pakrooh; János Pénzes",
+     "date": "2023-10-16",
+     "title": "Driving factors of energy related CO2 emissions at a regional level in the residential sector of Iran",
+     "url": "https://www.nature.com/articles/s41598-023-44975-x",
+     "kind": "research",
+     "short_label": "Ata et al., 2023",
+     "apa": "Ata, B., Pakrooh, P., & Pénzes, J. (2023). Driving factors of energy related CO2 emissions at a regional level in the residential sector of Iran. Scientific Reports, 13, 17598. https://doi.org/10.1038/s41598-023-44975-x"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-yeongyang-basic-income-myeon",
+   "region": "국내",
+   "target_country": "KR",
+   "category": "경제지리학",
+   "title": "월 20만원 기본소득을 받는 영양군 면 주민들은 왜 돈 쓰기가 어렵다고 말할까요?",
+   "journal": "한겨레 · 2026-12-10",
+   "researchers": "김규현",
+   "source": {
+    "name": "한겨레",
+    "url": "https://www.hani.co.kr/arti/area/yeongnam/1291318.html",
+    "date": "2026-12-10",
+    "language": "ko",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "인구감소지역 영양군의 농어촌기본소득 실험…“월 20만원 쓰러 일부러 나가요”",
+    "author": "김규현",
+    "date_kind": "published"
+   },
+   "summary": "경북 영양군은 2월 말부터 모든 군민에게 월 20만원 기본소득을 지역화폐로 주고 있고, 매출 상위 가맹점 49곳의 매출은 평균 36% 늘었습니다. 하지만 가맹점의 69%가 영양읍에 몰려 있고 면 주민은 영양읍에서 월 10만원까지만 쓸 수 있어, 입암면 등 면 주민들은 돈 쓰기가 어렵다고 말합니다. 군은 10월부터 상점이 없는 마을로 찾아가는 마실장터를 열었습니다(김규현, 2026). 시범 10개 군이 가장 많이 제기한 불편도 면 지역의 사용처 부족이었습니다(농림축산식품부, 2026).",
+   "body": [
+    {
+     "h": "가게마다 붙은 ‘농촌기본소득 가맹점’ 스티커",
+     "p": "경북 영양군은 올해 2월 말부터 모든 군민에게 정부 지원 15만원에 군비 5만원을 더한 월 20만원을 카드형 지역화폐로 주고 있습니다. 이 돈은 영양군이 지정한 가맹점에서만 쓸 수 있고, 영양읍 주민은 3개월, 면 주민은 6개월 안에 써야 합니다. 읍내 식당에서 만난 김아무개(75)씨는 “안 쓰면 없어지는 돈이니까 그 돈 쓰려고 일부러 나오는 분들이 많아요”라고 했습니다. 영양군이 조사한 매출 상위 가맹점 49곳의 매출은 지급 전보다 평균 36% 늘었고, 업종별 사용률은 슈퍼·마트·식료품점이 32.4%로 가장 높고 음식점 16.7%, 주유소 9.9%, 하나로마트 9.1% 차례입니다(김규현, 2026). 2018년∼2020년 인천시와 경기도 주민의 결제 기록을 분석한 연구에서도 주민들은 지역사랑상품권을 쓰면서 대형유통업 같은 비가맹점에서 소형유통업 같은 가맹점으로 구매처를 옮겼습니다(윤상호, 2023). 기본소득은 쓸 수 있는 가게가 정해진 돈이어서, 주민이 어디서 장을 보는지가 가맹점이 어디에 있느냐를 따라 움직입니다."
+    },
+    {
+     "h": "영양읍에 몰린 가맹점 462곳과 월 10만원 한도",
+     "p": "영양군 지역화폐 가맹점은 69%(462개)가 영양읍에 몰려 있고, 면끼리도 입암면은 65곳인데 청기면은 21곳입니다. 기본소득 사용률은 읍 지역 89.1%, 면 지역 83.3%입니다. 군은 읍내로만 소비가 쏠리는 것을 막으려고 면 주민은 영양읍에서 월 10만원까지만 쓰게 했습니다. 입암면 버스정류장에서 만난 박아무개(80)씨는 “고마 아무 데나 쓰도록 해주면 좋겠는데, 노인들이 일부러 돈 맞차가 쓰기가 힘들어”라고 말했습니다(김규현, 2026). 3월 정부 현장 점검에서 시범 10개 군이 가장 많이 제기한 불편도 면 지역의 사용처 부족이었습니다. 농림축산식품부는 사용처 제한을 피하려는 주소 이전을 막으려고 면에서 읍으로 주소를 옮긴 경우 전수확인을 하기로 했습니다(농림축산식품부, 2026). 영양군 지역화폐 가맹점의 69%가 영양읍에 몰려 있는데, 군은 읍내로만 소비가 쏠리지 않도록 면 주민이 영양읍에서는 월 10만원까지만 쓰게 해 두어서 면 주민들은 가게가 적은 면에서 나머지 돈을 맞춰 써야 합니다."
+    },
+    {
+     "h": "면 79곳 가운데 72곳에서 늘어난 인구",
+     "p": "영양군 등 최초 시범 지역 10개 군은 10월 말 기준으로 선정 직전보다 인구가 5%가량 늘었고, 지역화폐 가맹점 913곳이 새로 문을 열었습니다(김규현, 2026). 늘어난 인구는 면에서 두드러졌습니다. 1년 동안 1차 시범 지역은 면 79곳 가운데 72곳에서 인구가 늘었고, 시범사업이 없는 나머지 군은 면 516곳 가운데 422곳에서 인구가 줄었습니다. 국세청 통계로 음식점·소매·미용 같은 생활업종 신규 사업자는 2~7월 1차 지역에서 전년 동기보다 9.3%, 나머지 군에서 10.5% 줄었습니다(문광호, 2026). 면에 주소를 둔 사람은 늘었지만, 생활업종 신규 사업자 수는 시범 지역과 나머지 군 모두 1년 전보다 줄어 차이가 크지 않았습니다."
+    },
+    {
+     "h": "경로당 앞으로 찾아가는 영양 마실장터",
+     "p": "영양군은 10월부터 반경 500m 안에 상점이 없는 ‘식품 사막 지대’에 지역 사회적연대경제 단체가 요일을 정해 경로당이나 마을회관 앞에서 장터를 여는 ‘영양 마실장터’를 시작했고, 10~11월에 1800여명이 들러 기본소득 3800여만원을 썼습니다. 김상효 한국농촌경제연구원 연구위원은 “지역에서 소비할 수 있는 재화나 서비스 공급을 늘리는 노력이 중요하다”고 말했습니다(김규현, 2026). 다른 시범 군의 면에도 새 가게가 들어섰습니다. 옥천군 청산면에는 청년이 미용실을 열었고, 연천군 청산면에는 헬스장이 처음 문을 열었으며, 농식품부는 영양군을 포함한 7개 지역에 이동장터 차량 등을 지원할 예정이라고 밝혔습니다(박광온, 2026). 김정욱 농식품부 농산업혁신정책실장은 사용처 부족과 관련한 불편을 모두 개선하지 못한 점을 이해해 달라고 하면서, 지역에 부족한 서비스를 늘리는 사회연대경제 활성화를 추진하겠다고 말했습니다(농림축산식품부, 2026). 면 주민이 쓸 수 있는 읍의 한도를 넓히기보다 장터와 가게를 면으로 보내는 방식입니다. 시범사업 지역은 처음 선정된 10개 군에 7곳이 더해졌고, 정부는 내년에 19곳을 더해 인구감소지역 69개 군의 과반인 36개 군으로 넓힙니다(김규현, 2026)."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "농어촌기본소득",
+    "영양군",
+    "지역화폐",
+    "가맹점",
+    "읍·면 격차",
+    "식품 사막"
+   ],
+   "curriculum": [
+    {
+     "code": "10통사2-02-03",
+     "gloss": "사회·공간 불평등과 정의로운 사회"
+    }
+   ],
+   "geo": {
+    "lat": 36.67,
+    "lon": 129.11,
+    "label": "경북 영양군 영양읍"
+   },
+   "topic_key": "yeongyang-rural-basic-income-myeon-merchant-gap",
+   "references": [
+    {
+     "id": "k-hani",
+     "author": "김규현",
+     "date": "2026-12-10",
+     "title": "인구감소지역 영양군의 농어촌기본소득 실험…“월 20만원 쓰러 일부러 나가요”",
+     "url": "https://www.hani.co.kr/arti/area/yeongnam/1291318.html",
+     "kind": "news",
+     "short_label": "김규현, 2026",
+     "apa": "김규현. (2026, 12월 10일). 인구감소지역 영양군의 농어촌기본소득 실험…“월 20만원 쓰러 일부러 나가요”. 한겨레."
+    },
+    {
+     "id": "k-mafra",
+     "author": "농림축산식품부",
+     "date": "2026-03-25",
+     "title": "농어촌 기본소득 시범사업, 현장 목소리 반영하고 지역 활력에 박차",
+     "url": "https://www.mafra.go.kr/home/5109/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaG9tZSUyRjc5MiUyRjU3NzQxOCUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
+     "kind": "official",
+     "short_label": "농림축산식품부, 2026",
+     "apa": "농림축산식품부. (2026, 3월 25일). 농어촌 기본소득 시범사업, 현장 목소리 반영하고 지역 활력에 박차 [보도자료]. 농림축산식품부."
+    },
+    {
+     "id": "k-wkhan",
+     "author": "문광호",
+     "date": "2026-11-02",
+     "title": "[단독] 기본소득 지역 청년 9%·소비 23% 증가…미도입 군과 격차 확대",
+     "url": "https://weekly.khan.co.kr/article/202611020600041",
+     "kind": "news",
+     "short_label": "문광호, 2026",
+     "apa": "문광호. (2026, 11월 2일). [단독] 기본소득 지역 청년 9%·소비 23% 증가…미도입 군과 격차 확대. 주간경향."
+    },
+    {
+     "id": "k-newsis",
+     "author": "박광온",
+     "date": "2026-05-12",
+     "title": "농식품부 \"농어촌 기본소득 시범사업 지역서 소비·창업↑\"",
+     "url": "https://www.newsis.com/view/NISX20260512_0003625632",
+     "kind": "news",
+     "short_label": "박광온, 2026",
+     "apa": "박광온. (2026, 5월 12일). 농식품부 \"농어촌 기본소득 시범사업 지역서 소비·창업↑\". 뉴시스."
+    },
+    {
+     "id": "k-paper",
+     "author": "윤상호",
+     "date": "n.d.",
+     "title": "지역사랑상품권과 지역주민의 소비 행태 변화",
+     "url": "https://scholar.kyobobook.co.kr/article/detail/4010047438137",
+     "kind": "research",
+     "short_label": "윤상호, 2023",
+     "apa": "윤상호. (2023). 지역사랑상품권과 지역주민의 소비 행태 변화. 재정학연구, 16(2), 39-88."
+    }
+   ]
+  }
+ ]
+}
