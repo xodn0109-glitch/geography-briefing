@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-16",
+ "format": "daily_deep",
+ "articles": [
+  {
+   "id": "2026-12-16-bowdens-silver-mine-lue-refused",
+   "region": "해외",
+   "target_country": "AU",
+   "category": "경제지리학",
+   "title": "호주 머지 근처 보든스 은광은 왜 루 마을 옆에서 허가를 받지 못했을까요?",
+   "journal": "ABC News · 2026-12-14",
+   "researchers": "Hamish Cole",
+   "source": {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-14/bowdens-silver-mine-near-mudgee-rejected-by-ipc/107484404",
+    "date": "2026-12-14",
+    "language": "en",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "Mine plan rejected for potentially 'irreversible' risks to human health",
+    "author": "Hamish Cole",
+    "date_kind": "published"
+   },
+   "summary": "뉴사우스웨일스 독립계획위원회는 14일 머지 근처 루 마을의 보든스 은광 개발 신청을 거절했습니다. 실버마인스는 23년 동안 광석 3000만 톤을 처리하려 했지만, 위원회는 가뭄 때 흙먼지를 누르고 납 노출을 관리할 물을 믿을 수 없어 루 마을과 공립학교 가까이에 있는 이 부지가 맞지 않는다고 판단했습니다(Cole, 2026a).",
+   "body": [
+    {
+     "h": "루 마을 은광 신청을 거절한 독립계획위원회",
+     "p": "뉴사우스웨일스주 독립계획위원회는 14일 중서부 머지 근처 루 마을에 들어설 예정이던 보든스 은광의 개발 신청을 거절했습니다. 실버마인스는 은·납·아연 광석 3000만 톤을 23년 동안 처리하려 했습니다. 위원회는 거절 이유서에서 가뭄 때 흙먼지를 누르고 납 노출을 관리할 물을 믿을 수 없다는 점을 들어, 루 마을과 공립학교 가까이에 있는 이 부지가 맞지 않는다고 판단했습니다. 개발 조건을 더 붙이는 방법도 검토했지만 받아들일 수 없는 위험이 남는다고 보았습니다(Cole, 2026a). 위원회는 신청서가 특히 가뭄 때 납 오염과 노출을 어떻게 관리할지 충분히 보여 주지 못했다고 밝혔고, 이런 문제를 승인 뒤의 관리계획으로 미루는 것도 적절하지 않다고 했습니다(Elliott, 2026). 위원회가 거절 이유로 든 것은 가뭄 때 쓸 물, 그리고 마을과 학교까지의 거리였습니다."
+    },
+    {
+     "h": "머지에서 동쪽으로 26km, 학교에서 2km",
+     "p": "실버마인스는 보든스를 호주에서 가장 큰 미개발 은 매장지로 소개하며, 광산 예정지는 머지에서 동쪽으로 약 26km 떨어진 뉴사우스웨일스 중서부에 있습니다. 광석에 납이 섞여 있어 노천 채굴에서 날린 먼지가 비가 적을 때 주변 집과 학교로 퍼질 위험이 있습니다(Bushletter Newsroom, 2026). 루 주민이자 지역 랜드케어 모임 회원인 수재나 화이트는 광산이 루 공립학교에서 2km 떨어진 곳에 들어선다고 말했고, 회사는 승인되면 주민에게 자발적인 혈중 납 검사를 제공하겠다고 했습니다(Cole, 2026c). 위원회는 이 광산이 일자리·투자·로열티와 핵심 광물 공급으로 주에 3억 4100만 달러의 순이익을 줄 수 있다고 인정하면서도, 건강 위험이 이 이익보다 크다고 보았습니다(Elliott, 2026). 뉴사우스웨일스 독립계획위원회는 가뭄 때 흙먼지를 누를 물을 믿을 만하게 확보하지 못하면 납이 섞인 먼지가 루 마을과 루 공립학교에 닿아 되돌릴 수 없는 건강 피해를 줄 수 있다고 보았고, 조건을 더 붙여도 그 위험이 남는다고 판단해 3억 4100만 달러로 추산된 경제적 이익보다 무겁게 여겼습니다."
+    },
+    {
+     "h": "지붕의 먼지와 빗물탱크",
+     "p": "루 마을 사람들은 처음 심사 때부터 먼지가 어디에 내려앉는지를 물었습니다. 2023년 청문회에서 광산 예정지 2km 안에 사는 은퇴 의사 수자나 챈들러는 “먼지는 어디로 갑니까? 우리 집 지붕 위입니다. 우리는 거기서 받은 물을 마십니다”라고 말했습니다(Gorman, 2023). 이번 거절 이유에도 납 먼지가 빗물탱크 오염 같은 기존 노출 경로에 더해질 수 있다는 점이 들어갔습니다(Elliott, 2026). 서호주 해안 도시 에스퍼런스에서는 2005년부터 매젤런 광산의 탄산납 정광을 항구로 실어 나른 뒤 2006년 말 새 수천 마리가 죽었고, 조사한 아이들의 혈액에는 모두 이 광산에서 온 납이 섞여 있었습니다. 어린아이의 경우 혈중 납 가운데 27~93%(평균 64%)가 이 광산의 납이었고, 손을 입에 대는 경로 말고 숨을 쉬는 경로도 일부 아주 어린아이와 부모에게 큰 몫을 했을 수 있다고 연구진은 보았습니다(Gulson et al., 2008). 루 주민이 걱정한 지붕과 물탱크, 그리고 에스퍼런스에서 확인된 바람과 호흡은 모두 먼지가 사람에게 닿는 길이고, 위원회가 가뭄 때의 물을 따진 것도 이 먼지가 날리지 않게 누르는 문제였습니다."
+    },
+    {
+     "h": "광업계의 반발과 회사의 다음 선택",
+     "p": "뉴사우스웨일스 광물협의회의 스티븐 갈릴리 대표는 이번 결정을 “제멋대로인” 결정이라 부르며 투자자에게 “아주 나쁜 신호”를 보낸다고 말했습니다. 실버마인스는 “매우 실망했다”며 법적 대응을 검토하겠다고 밝혔고, 머지 지역 보건 연대는 주정부에 이 지역을 납 없는 구역으로 정해 달라고 요구했습니다. 2018년 위원회가 생긴 뒤 승인한 사업은 206건이고 거절은 이번이 10번째입니다(Cole, 2026b). 이 광산은 2023년에 한 번 승인됐지만, 2024년 8월 항소법원이 필요한 송전선의 환경영향을 제대로 따지지 않았다며 그 승인을 무효로 했고, 새 위원회가 처음부터 다시 심사했습니다. 이번 심사에는 서면 의견 2000건 이상이 들어왔고 91명이 발언했으며 대부분 반대했습니다(Bushletter Newsroom, 2026). 같은 광산을 두고 업계는 투자 신호를, 주민과 보건 단체는 납 먼지를 앞세웁니다."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "보든스 은광",
+    "루 마을",
+    "납 먼지",
+    "독립계획위원회",
+    "뉴사우스웨일스",
+    "광산 입지"
+   ],
+   "curriculum": [
+    {
+     "code": "9사(지리)12-02",
+     "gloss": "개발과 보존의 글로컬 환경 이슈"
+    }
+   ],
+   "geo": {
+    "lat": -32.66,
+    "lon": 149.84,
+    "label": "호주 뉴사우스웨일스 루(머지 동쪽)"
+   },
+   "topic_key": "bowdens-silver-mine-lue-lead-refusal",
+   "references": [
+    {
+     "id": "o-abc1",
+     "author": "Hamish Cole",
+     "date": "2026-12-14",
+     "title": "Mine plan rejected for potentially 'irreversible' risks to human health",
+     "url": "https://www.abc.net.au/news/2026-12-14/bowdens-silver-mine-near-mudgee-rejected-by-ipc/107484404",
+     "kind": "news",
+     "short_label": "Cole, 2026a",
+     "apa": "Cole, H. (2026a, December 14). Mine plan rejected for potentially 'irreversible' risks to human health. ABC News."
+    },
+    {
+     "id": "o-abc2",
+     "author": "Hamish Cole",
+     "date": "2026-12-15",
+     "title": "NSW Minerals Council says 'rogue' silver mine decision will deter investment",
+     "url": "https://www.abc.net.au/news/2026-12-15/bowdens-ipc-decision-slammed-by-minerals-council/107500732",
+     "kind": "news",
+     "short_label": "Cole, 2026b",
+     "apa": "Cole, H. (2026b, December 15). NSW Minerals Council says 'rogue' silver mine decision will deter investment. ABC News."
+    },
+    {
+     "id": "o-abc3",
+     "author": "Hamish Cole",
+     "date": "2026-09-17",
+     "title": "Landcare group prepares for new battle against billion-dollar mine",
+     "url": "https://www.abc.net.au/news/2026-09-17/bowdens-silver-mine-reassessed-independent-planning-commission/107157934",
+     "kind": "news",
+     "short_label": "Cole, 2026c",
+     "apa": "Cole, H. (2026c, September 17). Landcare group prepares for new battle against billion-dollar mine. ABC News."
+    },
+    {
+     "id": "o-mcau",
+     "author": "Maddison Elliott",
+     "date": "2026-12-15",
+     "title": "IPC rejects Silver Mines’ Bowdens application over health risks",
+     "url": "https://mining.com.au/ipc-rejects-silver-mines-bowdens-silver-mine-application/",
+     "kind": "news",
+     "short_label": "Elliott, 2026",
+     "apa": "Elliott, M. (2026, December 15). IPC rejects Silver Mines’ Bowdens application over health risks. Mining.com.au."
+    },
+    {
+     "id": "o-bush",
+     "author": "Bushletter Newsroom",
+     "date": "2026-12-15",
+     "title": "NSW blocks Bowdens silver mine over lead dust risk",
+     "url": "https://www.bushletter.com/bowdens-silver-mine-refused-planning-commission/",
+     "kind": "news",
+     "short_label": "Bushletter Newsroom, 2026",
+     "apa": "Bushletter Newsroom. (2026, December 15). NSW blocks Bowdens silver mine over lead dust risk. Bushletter."
+    },
+    {
+     "id": "o-abc23",
+     "author": "Mollie Gorman",
+     "date": "2023-02-16",
+     "title": "NSW lead and silver mine would 'destroy' health 'for the sake of a few jobs', inquiry told",
+     "url": "https://www.abc.net.au/news/2023-02-16/ipc-hearings-bowdens-silver-project-mudgee-lead-mine/101980428",
+     "kind": "news",
+     "short_label": "Gorman, 2023",
+     "apa": "Gorman, M. (2023, February 16). NSW lead and silver mine would 'destroy' health 'for the sake of a few jobs', inquiry told. ABC News."
+    },
+    {
+     "id": "o-gulson",
+     "author": "Brian Gulson, Michael Korsch, Martin Matisons, Charles Douglas, Lindsay Gillam, Virginia McLaughlin",
+     "date": "2008-10-23",
+     "title": "Windblown Lead Carbonate as the Main Source of Lead in Blood of Children from a Seaside Community: An Example of Local Birds as “Canaries in the Mine”",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2627859/",
+     "kind": "research",
+     "short_label": "Gulson et al., 2008",
+     "apa": "Gulson, B., Korsch, M., Matisons, M., Douglas, C., Gillam, L., & McLaughlin, V. (2008). Windblown lead carbonate as the main source of lead in blood of children from a seaside community: An example of local birds as “canaries in the mine”. Environmental Health Perspectives, 117(1), 148–154. https://doi.org/10.1289/ehp.11577"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-ulsan-floating-offshore-wind-cost",
+   "region": "국내",
+   "target_country": "KR",
+   "category": "경제지리학",
+   "title": "울산 앞바다 부유식 해상풍력은 왜 발전단가를 낮추기 어려울까요?",
+   "journal": "경상일보 · 2026-12-16",
+   "researchers": "석현주",
+   "source": {
+    "name": "경상일보",
+    "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075345",
+    "date": "2026-12-16",
+    "language": "ko",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "울산 부유식해상풍력 추진단 발족 \"초기 위험 분담, 한곳이라도 완공 급선무\"",
+    "author": "석현주",
+    "date_kind": "published"
+   },
+   "summary": "울산시는 15일 22개 기관·기업이 참여하는 부유식 해상풍력 추진단을 꾸렸습니다. 울산 앞바다에서는 3.5GW 규모의 민간 사업이 추진되고 있지만 올해 귀신고래와 반딧불이가 발전사업 허가를 반납했고, 간담회에서는 발전단가를 낮추는 일이 가장 큰 화두였습니다(석현주, 2026).",
+   "body": [
+    {
+     "h": "울산시청에 모인 22개 기관·기업",
+     "p": "울산시는 15일 시청 대회의실에서 김상욱 시장을 단장으로 22개 기관·기업이 참여하는 ‘울산 부유식 해상풍력 추진단’을 발족했습니다. 울산 앞바다에서는 3.5GW 규모의 민간 주도 부유식 해상풍력 사업이 추진되고 있지만, 올해 들어 귀신고래(1.5GW)와 반딧불이(0.75GW)가 잇따라 발전사업 허가를 반납했습니다. 이날 간담회에서 가장 큰 화두는 발전사업의 경제성을 판단하는 균등화발전비용을 낮추는 일이었고, 해울이 측은 정부가 5년 안에 발전단가를 지금의 절반 수준으로 낮추려 하지만 현실적으로 어렵다고 밝혔습니다(석현주, 2026). 개발사들은 공유수면 점·사용료 부담 완화와 계약기간 연장, 물가 변동을 반영하는 계약구조도 요청했습니다(김준형, 2026a). 추진단이 꾸려진 날 개발사들이 내놓은 요구는 대부분 비용에 관한 것이었습니다."
+    },
+    {
+     "h": "울산항에서 58~60km 떨어진 바다",
+     "p": "울산 앞바다는 초속 7.5~9m의 바람과 수심 약 150m의 넓은 대륙붕이 있어 부유식 해상풍력에 맞는 자연조건으로 꼽혔고, 부유식은 먼바다로 갈수록 바람이 좋고 해안 주민 반대와 어업 피해를 줄일 수 있다는 장점이 있습니다(최윤지, 2020). 철수한 귀신고래는 울산항 동쪽 60km 바다에 약 12조원을 들여 1.5GW 단지를 짓는 사업이었고, 처음 약 9조원으로 계획한 투자 규모가 세계적인 물가 상승 속에 최소 12조원으로 불어났습니다. 반딧불이(750MW)는 울산항 남동쪽 58km 바다에서 추진됐습니다(조혜정, 2026). 2024년 개발사 5곳이 한전과 송전설비 이용계약을 맺을 때 6GW였던 사업 규모는 지금 3.5GW로 줄었습니다(김준형, 2026b). 울산 앞바다의 장점으로 꼽힌 먼바다의 바람과 깊은 대륙붕은 지금 남은 3.5GW 사업들이 들어설 해역의 조건이기도 합니다."
+    },
+    {
+     "h": "실적 없는 첫 단지와 해외 장비",
+     "p": "해울이 측은 상업운전 실적이 부족해 기자재 공급사에 까다로운 성능보증 조건이 붙고 금융기관이 사업 위험을 고려해 높은 금리를 요구하는 고비용 구조가 만들어졌다고 지적했습니다. 두산에너빌리티 측은 터빈이 전체 해상풍력 건설비에서 차지하는 비중이 25~30%여서 터빈 가격을 10% 낮춰도 전체 사업비는 2~3%만 줄어든다고 설명하며, 국내 전용 항만과 설치선박, 대형 예인선이 부족해 비싼 해외 장비에 기대는 구조부터 고쳐야 한다고 했습니다. HD현대중공업 측은 발전기 1~2기를 먼저 설치해 실제 발전량과 가동률을 검증하면 금융 조달 비용을 낮출 수 있다고 제안했습니다(석현주, 2026). 하나해운은 2028년 완성을 목표로 전용 설치선박을 건조하고 있다며 금융 지원을 요청했고, GS엔텍은 기자재 보관·공급을 위한 항만·물류 공간을 요구했습니다(김준형, 2026a). 해울이 측은 상업운전 실적이 부족해 기자재 공급사에 까다로운 성능보증 조건이 붙고 금융기관이 높은 금리를 요구한다고 말하고, 두산에너빌리티 측은 터빈 가격을 10% 낮춰도 전체 사업비는 2~3%만 줄며 국내 전용 항만과 설치선박이 부족해 비싼 해외 장비에 기대야 한다고 설명합니다."
+    },
+    {
+     "h": "정부가 낮추려는 상한가와 늘어난 사업비",
+     "p": "정부는 해상풍력 발전단가를 낮추려 합니다. 기후에너지환경부는 지난해 12월 업무보고에서 발전단가를 kWh당 330원 수준에서 2030년 250원까지 낮추겠다고 보고했고, 2026년 상반기 고정가 경쟁입찰 상한가는 3% 넘게 내려 고정식 기준 kWh당 171.229원이 됐습니다. 최덕환 한국풍력산업협회 대외협력실장은 100MW 규모 사업비가 2022년 8700억원에서 올해 9월 9850억원으로 올랐다는 추정치를 내놓았습니다(김승환, 2026). 울산 부유식 풍력 입찰에는 아무도 들어오지 않았고, 업계는 유럽이 단가를 150원대까지 낮춘 것은 설치 규모 10GW 이상에서 규모의 경제가 작동한 결과라며 3GW에도 못 미치는 국내 시장과는 다르다고 봅니다(조은비, 2026). 첫 부유식 해상풍력단지를 지으려는 울산 앞바다를 대상으로 예시 터빈의 균등화발전비용을 계산한 2023년 연구에서는 평균 MWh당 297,090원, 최소 251,080원, 최대 341,910원으로 나왔습니다(이동훈·임희창, 2023). 정부는 상한가를 내리고 있고, 업계는 같은 시기 사업비가 올랐다고 말합니다."
+    },
+    {
+     "h": "남신항과 1~2기 실증, 2033년 상업운영 목표",
+     "p": "김 시장은 규모의 경제를 이룰 산업 기반이 중요하다며 울산지방해양수산청에 울산 남신항 개발사업을 패스트트랙으로 빠르게 추진할 방안을 요청했고, 울산시는 울산테크노파크 주관으로 실무추진단을 가동해 사업 이행 로드맵을 세울 계획입니다(석현주, 2026). 울산시는 내년 초 제주·전남·광주·인천 등과 초광역 연대체를 꾸려 중앙정부에 함께 정책 개선을 요청할 계획이고, 올해 상반기 입찰에서 선정된 532MW 규모 해울이2의 사업자는 2030년 건설 착수, 2033년 상업운영을 목표로 제시했습니다(김준형, 2026a). 울산시가 남신항을 서둘러 달라고 한 요청은 두산에너빌리티 측이 비용의 이유로 든 항만 부족과 같은 항목을 겨냥합니다."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "울산 부유식 해상풍력",
+    "균등화발전비용",
+    "귀신고래",
+    "해울이",
+    "설치선박",
+    "남신항"
+   ],
+   "curriculum": [
+    {
+     "code": "12한탐04-04",
+     "gloss": "에너지원별 쟁점과 에너지 정책"
+    }
+   ],
+   "geo": {
+    "lat": 35.35,
+    "lon": 129.84,
+    "label": "울산 앞바다 부유식 해상풍력 예정 해역"
+   },
+   "topic_key": "ulsan-floating-offshore-wind-cost",
+   "references": [
+    {
+     "id": "k-ksilbo",
+     "author": "석현주",
+     "date": "2026-12-16",
+     "title": "울산 부유식해상풍력 추진단 발족 \"초기 위험 분담, 한곳이라도 완공 급선무\"",
+     "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075345",
+     "kind": "news",
+     "short_label": "석현주, 2026",
+     "apa": "석현주. (2026, 12월 16일). 울산 부유식해상풍력 추진단 발족 \"초기 위험 분담, 한곳이라도 완공 급선무\". 경상일보."
+    },
+    {
+     "id": "k-iusm1",
+     "author": "김준형",
+     "date": "2026-12-15",
+     "title": "울산 부유식 해상풍력 ‘원팀’ 출범…실증·인프라 확보 관건",
+     "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1071705",
+     "kind": "news",
+     "short_label": "김준형, 2026a",
+     "apa": "김준형. (2026a, 12월 15일). 울산 부유식 해상풍력 ‘원팀’ 출범…실증·인프라 확보 관건. 울산매일."
+    },
+    {
+     "id": "k-iusm2",
+     "author": "김준형",
+     "date": "2026-11-12",
+     "title": "6GW서 3.5GW로 축소…울산시, 해상풍력 정부 지원 요청",
+     "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1070461",
+     "kind": "news",
+     "short_label": "김준형, 2026b",
+     "apa": "김준형. (2026b, 11월 12일). 6GW서 3.5GW로 축소…울산시, 해상풍력 정부 지원 요청. 울산매일."
+    },
+    {
+     "id": "k-gg",
+     "author": "조혜정",
+     "date": "2026-01-14",
+     "title": "12조 ‘귀신고래’ 침몰…세계최대 울산 먼바다 해상풍력 조성사업 ‘철수’",
+     "url": "https://v.daum.net/v/20260114195009965",
+     "kind": "news",
+     "short_label": "조혜정, 2026",
+     "apa": "조혜정. (2026, 1월 14일). 12조 ‘귀신고래’ 침몰…세계최대 울산 먼바다 해상풍력 조성사업 ‘철수’. 울산매일(다음 뉴스 전재)."
+    },
+    {
+     "id": "k-ekn",
+     "author": "최윤지",
+     "date": "2020-09-10",
+     "title": "울산 부유식 해상풍력발전 사업 `급물살`…과제도 `첩첩산중`",
+     "url": "https://m.ekn.kr/view.php?key=522473",
+     "kind": "news",
+     "short_label": "최윤지, 2020",
+     "apa": "최윤지. (2020, 9월 10일). 울산 부유식 해상풍력발전 사업 `급물살`…과제도 `첩첩산중`. 에너지경제신문."
+    },
+    {
+     "id": "k-segye",
+     "author": "김승환",
+     "date": "2026-10-21",
+     "title": "보급 늘리고 가격 낮추라는데… 업계 “사업성 악화” 속앓이 [심층기획-韓 해상풍력 ‘트릴레마’]",
+     "url": "https://www.segye.com:443/newsView/20261021520317",
+     "kind": "news",
+     "short_label": "김승환, 2026",
+     "apa": "김승환. (2026, 10월 21일). 보급 늘리고 가격 낮추라는데… 업계 “사업성 악화” 속앓이 [심층기획-韓 해상풍력 ‘트릴레마’]. 세계일보."
+    },
+    {
+     "id": "k-deal",
+     "author": "조은비",
+     "date": "2026-05-22",
+     "title": "두산·LS전선·대한전선 나섰는데 풍력 발주 '공회전'",
+     "url": "https://dealsite.co.kr/articles/162339",
+     "kind": "news",
+     "short_label": "조은비, 2026",
+     "apa": "조은비. (2026, 5월 22일). 두산·LS전선·대한전선 나섰는데 풍력 발주 '공회전'. 딜사이트."
+    },
+    {
+     "id": "k-lee",
+     "author": "이동훈, 임희창",
+     "date": "2023-03-31",
+     "title": "울산 앞바다 8 MW급 부유식 해상풍력터빈의 LCOE 연구",
+     "url": "https://koreascience.kr/article/JAKO202320733779655.page",
+     "kind": "research",
+     "short_label": "이동훈·임희창, 2023",
+     "apa": "이동훈, 임희창. (2023). 울산 앞바다 8 MW급 부유식 해상풍력터빈의 LCOE 연구. 풍력에너지저널, 14(1), 5-13. https://doi.org/10.33519/kwea.2023.14.1.001"
+    }
+   ]
+  }
+ ]
+}
