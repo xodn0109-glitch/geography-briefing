@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-17",
+ "format": "daily_deep",
+ "articles": [
+  {
+   "id": "2026-12-17-mojave-cadiz-groundwater-recharge",
+   "region": "해외",
+   "target_country": "US",
+   "category": "지형학",
+   "title": "모하비 사막 지하수를 퍼 올리려는 카디스 사업, 계산은 어디서 갈릴까요?",
+   "journal": "Associated Press · 2026-12-16",
+   "researchers": "Dorany Pineda",
+   "source": {
+    "name": "Associated Press",
+    "url": "https://www.ksat.com/news/national/2026/12/16/in-the-arid-mojave-desert-a-decades-long-groundwater-plan-raises-fears-for-some-and-hope-for-others/",
+    "date": "2026-12-16",
+    "language": "en",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "In the arid Mojave Desert, a decades-long groundwater plan raises fears for some and hope for others",
+    "author": "Dorany Pineda",
+    "date_kind": "published"
+   },
+   "summary": "민간 물 회사 카디스가 캘리포니아 모하비 사막 지하수를 50년 동안 연평균 5만 에이커피트씩 퍼 올리려는 계획이 올여름 가스관 전환 허가로 다시 움직이고, 원주민 부족과 보전 단체는 소송을 냈습니다. 회사 추정은 주변 산의 비와 눈 녹은 물이 해마다 약 3만 2000에이커피트를 채운다고 보지만 미국지질조사국 추정은 2000~1만 에이커피트이고, 18km 떨어진 보난자 샘이 대수층과 이어져 있는지에 대해서도 판단이 엇갈립니다(Pineda, 2026).",
+   "body": [
+    {
+     "h": "가스관을 물길로 바꾸는 허가",
+     "p": "민간 물 회사 카디스는 캘리포니아 남동부 자기 땅 아래의 지하수를 해마다 수십억 갤런씩 퍼 올려 팔려는 계획을 수십 년째 추진해 왔습니다. 올여름 연방 토지관리국(BLM)에서 공유지를 가로지르는 가스관을 물 수송관으로 바꾸는 허가를 받으면서 계획이 다시 힘을 얻었고, 보전 단체와 원주민 부족은 새 소송을 냈습니다(Pineda, 2026). 토지관리국이 7월에 내준 것은 카디스가 세운 펜너갭 상호수도회사가 연방 토지 구간의 기존 220마일 천연가스관을 물 수송관으로 바꾸도록 한 50년 통행권이며, 양수장 7곳 건설도 함께 허가됐습니다. 카디스는 이 관으로 처음에는 하이데저트와 인랜드엠파이어의 지역사회·물 기관에 해마다 최대 2만 5000에이커피트를 보낼 수 있다고 말합니다(von Kaenel, 2026a). 체메후에비 부족·포트모하비 부족 등이 낸 소송과 생물다양성센터·시에라클럽이 낸 소송은 토지관리국이 사업의 환경·문화 영향을 충분히 분석하지 않았다고 주장합니다(von Kaenel, 2026b). 허가는 물을 나를 길을 열었고, 소송은 그 물을 퍼낼 때 사막과 샘에 생길 변화를 문제 삼습니다."
+    },
+    {
+     "h": "주변 산이 해마다 채우는 물의 양",
+     "p": "카디스는 50년 동안 연평균 50,000에이커피트를 끌어올리고 물을 땅속에 저장하려 합니다. 회사가 2010년 환경 컨설팅사에 맡겨 낸 추정은 주변 산의 비와 눈 녹은 물이 대수층을 해마다 약 32,000에이커피트씩 채운다고 보며, 카디스는 그대로 두면 증발하거나 마른 호수에 닿아 짠물이 될 물을 잡아 두는 보전 사업이라고 설명합니다. 미국지질조사국(USGS)의 자연 재충전량 추정은 해마다 2,000~10,000에이커피트로 회사 추정보다 훨씬 낮고, 회사 추정을 검토한 일부 의견은 그 방법이 재충전을 과대 반영할 수 있고 역사적으로 습했던 시기를 대표한다고 지적합니다(Pineda, 2026). 모하비 사막 남동부에서 이전 연구자들이 계산한 재충전량은 약 2,500에서 약 37,000에이커피트까지 열 배 넘게 벌어져 있으며, 2018년 연구는 샘물의 방사성탄소 연대로 이 폭을 좁히려 했습니다(Love & Zdon, 2018). 회사 계획대로라면 한 해에 빼는 물은 회사 자신이 추정한 재충전량보다도 많고, 지질조사국 추정과 견주면 그 차이가 훨씬 커집니다."
+    },
+    {
+     "h": "우물 몇 개로 잰 넓은 분지",
+     "p": "지질조사국 추정 작업에 참여했던 은퇴 수문학자 존 이즈비키는 카디스의 재충전 추정을 이끈 우물 몇 개로는 그렇게 넓은 지역을 파악하기에 매우 부족할 것이라고 말했습니다. 그는 분지에 물이 많아 끌어올리는 것 자체는 가능하다고 보지만 얼마나 빨리 다시 채워지는지에는 동의하지 않습니다. 지질조사국 수문학자 메건 파이퍼는 여러 결과가 엇갈리는 것을 두고 「우리가 충분히 알지 못한다」는 점을 보여준다고 말했습니다(Pineda, 2026). 건조·반건조 지역의 재충전량은 지역 기후와 지표 성질, 지하 특성처럼 장소와 시기에 따라 크게 달라지는 요소에 달려 있어 전통적인 계산법으로는 값이 넓게 벌어지며, 모하비 사막 남동부가 그런 곳입니다(Love & Zdon, 2018). 여름에 낸 소송의 원고들은 사업이 지하수위를 적어도 80피트(24m) 낮추고, 양수를 멈춘 뒤에도 대수층이 지금 수준으로 돌아오는 데 400년 가까이 걸릴 수 있다고 주장했습니다. 카디스의 수전 케네디 최고경영자는 너무 많이, 너무 빨리, 잘못된 곳에서 퍼낼 때만 마른 호수 바닥의 짠물이 우물로 올라오거나 철로가 휠 수 있고 지하수 관리와 감시로 이를 막겠다고 말했습니다(Pineda, 2026). 재충전 속도를 얼마로 보느냐에 따라, 관리와 감시로 위험을 막을 수 있다는 회사의 설명과 회복에 수백 년이 걸린다는 원고들의 주장이 서로 다른 그림이 됩니다."
+    },
+    {
+     "h": "양수 예정지에서 18km 떨어진 보난자 샘",
+     "p": "양수 예정지에서 약 11마일(18km) 떨어진 보난자 샘은 동식물이 기대는 민물 샘이며 체메후에비 부족과 포트모하비 부족에게 영적인 의미를 지닙니다. 반대 측은 지하수를 빼면 보난자를 비롯한 샘들이 마를 것이라고 말하고, 소송에 참여한 원주민토지보전협회의 마이클 마드리갈 이사장은 이곳들이 훼손되면 문화와 영성을 이어 갈 능력에 끔찍한 손실이 될 것이라고 말했습니다. 다른 부족인 리튼 랜체리아는 이 사업에 투자하고 있습니다. 2012년 환경영향보고서는 샘의 물이 대수층이 아니라 산에서 흘러내리는 빗물에서 오므로 사업이 샘을 해치지 않는다고 결론지었습니다(Pineda, 2026). 이 지역 샘들의 지하수 연대와 마르지 않는 흐름은 국지적인 빗물만으로는 설명되지 않아 상당한 지하수가 보태져야 하고, 보난자 샘도 지역 분지 충적 대수층과 수문학적으로 이어져 있다고 2018년 연구는 보았습니다(Love & Zdon, 2018). 클리퍼산맥 기슭의 보난자 샘과, 샘에서 남서쪽으로 22km 넘게 떨어지고 약 400m 낮은 카디스 농업용 우물의 물을 한 해 넘게 함께 채취해 비교한 2025년 연구는 두 물의 수질이 달라 둘 사이의 수리적 연결이 없거나 약하다고 보았습니다(Stevens & Kreamer, 2025). 카디스는 주변 산의 비와 눈 녹은 물이 대수층을 해마다 약 32,000에이커피트씩 채운다고 보고 연평균 50,000에이커피트를 퍼 올리려 하지만, 미국지질조사국은 자연 재충전량을 해마다 2,000~10,000에이커피트로 추정합니다. 양수 예정지에서 약 18km 떨어진 보난자 샘이 그 대수층과 이어져 있는지를 두고도, 샘물이 산의 빗물에서 온다는 2012년 환경영향보고서와 샘이 마를 것이라는 반대 측의 판단이 다릅니다."
+    },
+    {
+     "h": "주토지위원회의 2027년 초 판단",
+     "p": "사업이 나아가려면 캘리포니아 주토지위원회가 2019년 법에 따라 사업이 자연·문화 자원에 해를 끼치지 않는다고 판단해야 하고, 카디스는 주 소유 토지 구간의 수송관 사용 승인도 받아야 합니다. 위원회는 2027년 초까지 두 안건을 다룰 것으로 예상합니다. 지역구 연방 하원의원들은 9월 위원회에 보낸 서한에서 이 사업이 캘리포니아 사막에 받아들일 수 없는 위험이라고 썼고, 사업지와 같은 카운티에 있는 폰태나시의 시장은 수송관 전환이 새 지역 수원을 마련하는 데 도움이 된다는 지지 서한을 보냈습니다(Pineda, 2026). 사업지는 샌버너디노 카운티의 모하비 지하수은행 예정지이고, 수송관은 하이데저트와 인랜드엠파이어로 물을 보낼 계획입니다(von Kaenel, 2026a). 주토지위원회가 따질 자연·문화 자원 피해 여부는 원주민 부족에게 영적 의미가 있는 보난자 샘이 이 대수층과 이어져 있느냐는 물음과 겹칩니다."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "모하비 사막",
+    "카디스",
+    "지하수 재충전",
+    "보난자 샘",
+    "미국지질조사국",
+    "원주민 부족"
+   ],
+   "curriculum": [
+    {
+     "code": "12세지02-01",
+     "gloss": "기후를 활용·극복한 인간 생활"
+    }
+   ],
+   "geo": {
+    "lat": 34.6,
+    "lon": -115.4,
+    "label": "미국 캘리포니아 모하비 사막 카디스 양수 예정지"
+   },
+   "topic_key": "mojave-cadiz-groundwater-recharge",
+   "references": [
+    {
+     "id": "o-ap",
+     "author": "Dorany Pineda",
+     "date": "2026-12-16",
+     "title": "In the arid Mojave Desert, a decades-long groundwater plan raises fears for some and hope for others",
+     "url": "https://www.ksat.com/news/national/2026/12/16/in-the-arid-mojave-desert-a-decades-long-groundwater-plan-raises-fears-for-some-and-hope-for-others/",
+     "kind": "news",
+     "short_label": "Pineda, 2026",
+     "apa": "Pineda, D. (2026, December 16). In the arid Mojave Desert, a decades-long groundwater plan raises fears for some and hope for others. Associated Press."
+    },
+    {
+     "id": "o-ee1",
+     "author": "Camille von Kaenel",
+     "date": "2026-07-13",
+     "title": "Trump admin OKs controversial Mojave groundwater pumping project",
+     "url": "https://www.eenews.net/articles/trump-admin-oks-controversial-mojave-groundwater-pumping-project/",
+     "kind": "news",
+     "short_label": "von Kaenel, 2026a",
+     "apa": "von Kaenel, C. (2026a, July 13). Trump admin OKs controversial Mojave groundwater pumping project. E&E News."
+    },
+    {
+     "id": "o-ee2",
+     "author": "Camille von Kaenel",
+     "date": "2026-07-29",
+     "title": "Tribes, enviro groups sue to block Mojave Desert groundwater project",
+     "url": "https://www.eenews.net/articles/tribes-enviro-groups-sue-to-block-mojave-desert-groundwater-project/",
+     "kind": "news",
+     "short_label": "von Kaenel, 2026b",
+     "apa": "von Kaenel, C. (2026b, July 29). Tribes, enviro groups sue to block Mojave Desert groundwater project. E&E News."
+    },
+    {
+     "id": "o-love",
+     "author": "Love, A. H., & Zdon, A.",
+     "date": "2018-09-13",
+     "title": "Use of Radiocarbon Ages to Narrow Groundwater Recharge Estimates in the Southeastern Mojave Desert, USA",
+     "url": "https://www.mdpi.com/2306-5338/5/3/51",
+     "kind": "research",
+     "short_label": "Love & Zdon, 2018",
+     "apa": "Love, A. H., & Zdon, A. (2018). Use of radiocarbon ages to narrow groundwater recharge estimates in the southeastern Mojave Desert, USA. Hydrology, 5(3), 51."
+    },
+    {
+     "id": "o-stevens",
+     "author": "Stevens, L., & Kreamer, D. K.",
+     "date": "2025-11-13",
+     "title": "Informing future management decisions by comparison of the largest freshwater spring in the southeastern Mojave Desert with groundwater quality from downgradient wells, Mojave Trails National Monument, USA",
+     "url": "https://link.springer.com/article/10.1007/s10040-025-02951-x",
+     "kind": "research",
+     "short_label": "Stevens & Kreamer, 2025",
+     "apa": "Stevens, L., & Kreamer, D. K. (2025). Informing future management decisions by comparison of the largest freshwater spring in the southeastern Mojave Desert with groundwater quality from downgradient wells, Mojave Trails National Monument, USA. Hydrogeology Journal, 33, 2181–2196."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-jeonnam-gwangju-winter-rain-crop-damage",
+   "region": "국내",
+   "target_country": "KR",
+   "category": "기후학",
+   "title": "겨울비는 전남광주의 콩밭과 시금치밭을 어떻게 망가뜨렸을까요?",
+   "journal": "한겨레 · 2026-12-16",
+   "researchers": "김용희",
+   "source": {
+    "name": "한겨레",
+    "url": "https://www.hani.co.kr/arti/area/honam/1292284.html",
+    "date": "2026-12-16",
+    "language": "ko",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "작년보다 5배 쏟아진 겨울비…전남광주 콩·시금치 35억 피해",
+    "author": "김용희",
+    "date_kind": "published"
+   },
+   "summary": "전남광주통합특별시는 16일 잦은 비와 우박으로 이달 13일 기준 35억 원 상당의 농작물 피해가 났다고 밝혔습니다. 지난달과 이달 비는 지난해 같은 기간의 3.9배, 5.7배였고, 나주·영광·무안 등 1120㏊의 콩밭에서는 수확 전에 싹이 트거나 곰팡이가 생겼으며 신안 495㏊ 등 597㏊의 시금치밭에서는 고인 물에 뿌리가 썩었습니다. 시는 수확하지 않은 콩만 인정받는 지금 기준을 넓혀 수확한 콩까지 피해로 인정해 달라고 정부에 건의할 계획입니다(김용희, 2026).",
+   "body": [
+    {
+     "h": "시정회의에 보고된 35억 원 피해",
+     "p": "전남광주통합특별시는 16일 시정회의에서 잦은 비와 갑작스러운 우박으로 이달 13일 기준 35억 원 상당의 농작물 피해가 났다고 밝혔습니다. 전남광주에는 지난달 15일 동안 127.5㎜, 이달 1~14일에는 9일 동안 100.6㎜의 비가 내려 지난해 같은 기간보다 지난달은 3.9배, 이달은 5.7배 많았습니다(김용희, 2026). 평년 12월 강수량은 30~40㎜ 수준인데, 이달 초 닷새 넘게 이어진 비로 무안에 66㎜, 해남 북일면에 62㎜가 내렸습니다(정유철, 2026). 무안 한 곳에 며칠 사이 내린 비만으로 평년 12월 한 달 강수량을 넘었습니다."
+    },
+    {
+     "h": "나주·영광·무안에서 싹이 튼 콩",
+     "p": "콩은 수확 전에 싹이 트거나 곰팡이가 생겨 나주 331㏊, 영광 177㏊, 무안 145㏊ 등 1329농가 1120㏊가 피해를 봤고 복구비 11억 2000만 원이 책정됐습니다(김용희, 2026). 쌀 생산량 감축 정책으로 콩밭이 늘어난 가운데 지난가을부터 이어진 잦은 비에 수확하지 못한 콩에 싹이 트는 ‘수발아’ 피해 면적은 전국에서 정부 잠정치 1500㏊에 이릅니다(이승은, 2026). 수확기 비로 국내 콩 수확이 늦어지는 문제를 다룬 국립식량과학원 실험에서는 비를 맞지 않은 콩은 40일 늦게 거둬도 발아율이 95% 넘게 유지됐지만, 비를 맞힌 뒤 밭에서 거둔 대원콩과 풍산나물콩의 발아율은 40일 지연 뒤 77.2%와 76.5%로 떨어졌고 병든 낟알 비율도 수확이 늦어질수록 늘었습니다(이인혜 외, 2020). 전남광주의 콩 피해는 거두지 못하고 밭에 남은 콩이 비를 맞으며 생겼습니다."
+    },
+    {
+     "h": "신안 시금치밭에 고인 물",
+     "p": "시금치는 물이 고여 뿌리가 숨을 못 쉬어 썩는 현상으로 신안 1084농가 495㏊ 등 1555농가 597㏊가 피해를 봤고, 복구비 17억 5700만 원이 필요한 것으로 집계됐습니다(김용희, 2026). 뿌리가 썩는 시금치 피해 면적은 전국에서 잠정 1600㏊에 이르렀고, 시금치 평균 소비자 가격은 이달 3일 기준 100g에 1085원으로 평년보다 38% 올랐습니다(이승은, 2026). 전남광주 시금치 피해 면적 597㏊ 가운데 495㏊가 신안 한 곳에서 나왔습니다. 지난달과 이달 전남광주에는 지난해 같은 기간의 3.9배와 5.7배에 이르는 비가 내렸고, 나주·영광·무안 등의 콩밭에서는 거두지 못한 콩에 싹이 트거나 곰팡이가 피었으며 신안 등의 시금치밭에서는 고인 물에 뿌리가 숨을 못 쉬어 썩었습니다."
+    },
+    {
+     "h": "무안·함평 양파밭을 찢은 우박",
+     "p": "지난 5일에는 우박이 쏟아져 무안·신안 등 376농가 291㏊에서 양파·양배추가 찢겼고, 복구비 7억 2750만 원이 필요한 것으로 집계됐습니다(김용희, 2026). 함평읍 석성리의 한 양파 농가는 5일 우박으로 양파 잎이 끊어지거나 찢겨 3000㎡ 규모의 피해를 입었고, 농협전남본부에 7일까지 접수된 피해 면적은 무안군 505㏊, 함평군 23㏊였습니다(김준원, 2026). 무안은 콩 피해와 우박 피해 집계에 모두 이름이 올랐습니다."
+    },
+    {
+     "h": "수확한 콩과 파종하지 못한 밭",
+     "p": "전남광주시는 수확하지 않은 콩만 피해를 인정받는 상황에서 수확한 콩까지 인정받을 수 있도록 정부에 건의할 계획이며, 보리 등 맥류는 땅속 배수 사업을 하고 봄 파종을 늘리려 보급 종자를 추가로 공급하기로 했습니다. 농민단체에 이어 진보당 전남광주통합특별시당은 피해 지역의 특별재난지역 선포와, 수확하지 못한 작물과 파종조차 하지 못한 작물의 농업재해 인정을 요구했습니다(김용희, 2026). 무안에서 17년째 배추 농사를 짓는 서순희(66)씨는 비가 계속 내리면서 배추 속으로 물이 들어가 밭의 배추 60%가량이 썩었다고 봤고, 전국농민회총연맹 광주전남연맹 이석하 정책위원장은 파종하지 못한 작물처럼 기존 재해보상이나 보험 기준으로 지원받기 어려운 피해도 곧바로 소득 감소로 이어진다고 말했습니다. 두류 피해 신고는 광주와 전남 22개 시·군에서 18일까지 받습니다(정유철, 2026). 피해 조사가 콩·시금치·양파처럼 피해가 확인된 작물에 맞춰져 있어, 무안의 배추와 파종 시기를 놓친 밭은 농민들이 요구하는 인정 범위와 지금의 조사 범위 사이에 놓여 있습니다."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "겨울비",
+    "전남광주",
+    "콩 수발아",
+    "신안 시금치",
+    "우박",
+    "농업재해"
+   ],
+   "curriculum": [
+    {
+     "code": "9사(지리)08-02",
+     "gloss": "우리나라 기후 특성과 지역별 대응"
+    }
+   ],
+   "geo": {
+    "lat": 34.99,
+    "lon": 126.48,
+    "label": "전남광주 무안·나주·신안 일대 농경지"
+   },
+   "topic_key": "jeonnam-gwangju-winter-rain-crop-damage",
+   "references": [
+    {
+     "id": "k-hani",
+     "author": "김용희",
+     "date": "2026-12-16",
+     "title": "작년보다 5배 쏟아진 겨울비…전남광주 콩·시금치 35억 피해",
+     "url": "https://www.hani.co.kr/arti/area/honam/1292284.html",
+     "kind": "news",
+     "short_label": "김용희, 2026",
+     "apa": "김용희. (2026, 12월 16일). 작년보다 5배 쏟아진 겨울비…전남광주 콩·시금치 35억 피해. 한겨레."
+    },
+    {
+     "id": "k-nocut",
+     "author": "정유철",
+     "date": "2026-12-10",
+     "title": "\"배추 60%가 썩었어요\"…때아닌 겨울비에 전남광주 농가 '한숨'",
+     "url": "https://www.nocutnews.co.kr/news/6620224",
+     "kind": "news",
+     "short_label": "정유철, 2026",
+     "apa": "정유철. (2026, 12월 10일). \"배추 60%가 썩었어요\"…때아닌 겨울비에 전남광주 농가 '한숨'. 노컷뉴스."
+    },
+    {
+     "id": "k-ytn",
+     "author": "이승은",
+     "date": "2026-12-06",
+     "title": "콩은 싹나고 시금치 썩고 보리·밀 파종 늦어져...농작물 덮친 이상기후",
+     "url": "https://www.ytn.co.kr/_ln/0102_202612061848081094",
+     "kind": "news",
+     "short_label": "이승은, 2026",
+     "apa": "이승은. (2026, 12월 6일). 콩은 싹나고 시금치 썩고 보리·밀 파종 늦어져...농작물 덮친 이상기후. YTN."
+    },
+    {
+     "id": "k-mtn",
+     "author": "김준원",
+     "date": "2026-12-09",
+     "title": "[글로컬픽] 민형배 특별시장, 함평 우박 피해현장 점검…신속 복구 당부",
+     "url": "https://news.mtn.co.kr/article/2026120910405520600",
+     "kind": "news",
+     "short_label": "김준원, 2026",
+     "apa": "김준원. (2026, 12월 9일). [글로컬픽] 민형배 특별시장, 함평 우박 피해현장 점검…신속 복구 당부. 머니투데이방송."
+    },
+    {
+     "id": "k-lee",
+     "author": "이인혜·서민정·박명렬·김남걸·이기범·이유영·김미향·이병원·윤홍태",
+     "date": "2020-12-01",
+     "title": "강우처리 및 수확 지연에 따른 콩 종실 특성 및 수량성 변화",
+     "url": "https://koreascience.kr/article/JAKO202034965719367.page",
+     "kind": "research",
+     "short_label": "이인혜 외, 2020",
+     "apa": "이인혜, 서민정, 박명렬, 김남걸, 이기범, 이유영, 김미향, 이병원, 윤홍태. (2020). 강우처리 및 수확 지연에 따른 콩 종실 특성 및 수량성 변화. 한국작물학회지, 65(4), 353-364."
+    }
+   ]
+  }
+ ]
+}
