@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-21",
+ "format": "daily_deep",
+ "articles": [
+  {
+   "id": "2026-12-21-rio-beach-checkpoints-race-mobility",
+   "region": "해외",
+   "target_country": "BR",
+   "category": "도시지리학",
+   "title": "모든 해변이 공공인 리우에서, ‘무관용’ 검문은 누구의 해변 가는 길을 막을까요?",
+   "journal": "The Guardian · 2026-12-19",
+   "researchers": "Tiago Rogero",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+    "date": "2026-12-19",
+    "language": "en",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
+    "author": "Tiago Rogero",
+    "date_kind": "published"
+   },
+   "summary": "리우데자네이루시는 이번 여름 주말과 공휴일마다 해변 입구 60곳에 검문소를 세우고, 북부와 남부를 잇는 버스 노선에서도 승객을 검색합니다. 남부에는 백인이 많이 살고 흑인은 파벨라와 외곽에 몰려 사는 도시에서, 검사와 인권 활동가들은 이 검문이 흑인과 가난한 사람에게 쏠려 이들의 이동과 여가를 막는다고 봅니다. 2022년 흑인은 리우 인구의 54%였지만 경찰 검문 대상의 63%였고, 시는 모두를 수색하며 권리를 존중한다고 밝혔습니다(Rogero, 2026).",
+   "body": [
+    {
+     "h": "해변 입구 60곳의 검문소",
+     "p": "리우데자네이루의 해변은 모두 공공 공간입니다. 이번 여름 주말과 공휴일에는 경찰과 시 요원 약 4000명이 해변 입구 60곳에 차단막과 금속탐지기를 놓고 검문하며, 시는 강도와 기물 파손을 막는 것이 목적이라고 밝혔습니다(Rogero, 2026). 13일 시작한 작전은 60일 동안 주말 오전 7시부터 오후 9시까지 이어지고, 플라멩구에서 바하지과라치바까지 10개 구역과 이우다두고베르나도르를 덮습니다. 시는 휴가철 이용객 증가와 여름철 절도·강도·공공기물 파손 신고가 20% 늘어난 것을 이유로 듭니다(Brasil de Fato, 2026). 시는 레미부터 레블롱까지 남부 해안에서 절도·강도가 일어난 지점 59곳을 찾아냈고, 도시안전 특별비서관 브레누 카르네발리는 “여름을 하나의 행사처럼 보겠다”며 붐비는 곳의 출입 통제와 도착 때 수색을 설명했습니다(Serra, 2026). 검문이 서는 자리는 모래사장이 아니라 해변으로 들어가는 길목이고, 시가 범죄 지점을 촘촘히 찾아낸 곳도 남부 해안입니다."
+    },
+    {
+     "h": "두 시간 걸려 플라멩구에 닿은 커플",
+     "p": "리우 남부에는 백인이 많이 살고, 흑인은 파벨라와 외곽 동네에 몰려 삽니다. 해변 입구 검문과 함께 북부와 남부를 잇는 버스 노선에서 승객을 검색하는 조치도 논란입니다. 리우 대도시권에 사는 디오구 아고스치뉴(22)와 알라이니 판탈레앙(27)은 열 달 만에 기차와 지하철로 두 시간을 가서 플라멩구 해변에 닿았습니다. 검문소 요원은 두 사람의 가방을 뒤졌고 옆의 백인 커플 가방은 뒤지지 않았습니다. 판탈레앙은 “우리는 사는 동네 밖으로 거의 나가지 않는데, 모처럼 쉬러 나오면 이런 일을 겪어야 한다”고 말했습니다(Rogero, 2026). 2015년에도 코파카바나와 이파네마 가까이 사는 소수만 걸어서 해변에 가고, 리우 주민 대부분은 대중교통으로 한 시간 넘게 이동한다고 보도됐습니다(Sganzerla, 2015). 검문은 백인이 많이 사는 남부 해변으로 들어오는 입구와 그곳으로 가는 버스 노선에 서고, 검사와 인권 활동가들은 이 검문이 외곽에서 오는 흑인과 가난한 사람에게 쏠려 이들의 해변 나들이를 막는다고 봅니다."
+    },
+    {
+     "h": "누구를 세울지는 요원이 고릅니다",
+     "p": "브라질 법은 영장 없는 몸수색을 무기를 지녔다는 ‘합리적 의심’이 있을 때만 허용하고, 그 판단은 허리춤이 불룩한 것 같은 객관적 기준에 따라야 합니다. 연방대법원은 흑인이라는 이유만으로 사람을 세울 수 없다고 밝힌 바 있습니다. 2022년 리우 인구의 54%인 흑인이 경찰 검문 대상의 63%를 차지했고, 인구의 45%인 백인은 31%였습니다(Rogero, 2026). 첫날 이파네마와 코파카바나의 요원들은 모든 이용객을 수색하지는 않으며, 누구를 세울지는 요원 각자가 ‘근거 있는 의심’으로 정한다고 말했습니다(Brasil de Fato, 2026). 그날 130명이 범죄 경력 조회를 받았고, 마약과 불법 담배를 지닌 남성 한 명이 경찰서로 넘겨졌으며 칼 한 자루가 압수됐습니다(Araújo, 2026). 시는 성명에서 ‘모두’를 수색하고 존엄과 개인의 권리를 존중한다고 밝혔습니다(Rogero, 2026). 시는 모두를 검사한다고 하고 현장 요원은 각자 고른다고 말합니다. 고르는 기준이 요원의 판단에 맡겨진 자리에서, 2022년 검문 통계는 흑인 쪽으로 기운 숫자를 보여 줍니다."
+    },
+    {
+     "h": "2015년 버스에서 내려진 십대들",
+     "p": "버스 검문은 처음이 아닙니다. 2015년 8월 경찰은 북부에서 코파카바나로 가는 버스를 세워 십대들을 경찰서로 데려갔고, 그 주말 150명이 해변 대신 경찰서에서 하루를 보냈습니다. 기자들이 만난 15명은 한 명을 빼고 모두 흑인이었고 무기나 마약을 지닌 사람은 없었습니다. 현장의 사회복지 공무원은 “남부 해변으로 가는 사람만 잡아 온다”며 이를 분리라고 불렀습니다(Sganzerla, 2015). 2년 전 비슷한 작전에서도 범죄를 저지르지 않은 미성년자들이 버스에서 내려져 보호시설로 옮겨졌습니다. 검사들은 이를 불법으로 보고 연방대법원에 가져갔고, 당국은 앞으로 비슷한 작전을 할 때 검찰 등 여러 기관의 승인을 받기로 합의했습니다. 검사들은 이번 작전이 이 절차를 거치지 않았다며 법원에서 다투고 있습니다(Rogero, 2026). 연방검찰은 11일 시에 닷새 안에 해변 수색과 출입 통제, 버스 검문을 설명하라고 요구했습니다(Brasil de Fato, 2026). 십 년 사이 바뀐 것은 검문의 주체와 장소이고, 북부에서 남부 해변으로 오는 버스가 검문 대상이라는 점은 같습니다."
+    },
+    {
+     "h": "관광 사진첩 속 리우의 해변",
+     "p": "리우 관광청 리오투르의 사진첩 ‘Life Style’을 분석한 연구는 해외 관광 시장에 도는 리우의 모습이 해변과 백인의 몸을 리우의 일상으로 내세우고, 흑인과 그들이 주로 사는 지역은 덜 보이게 한다고 봅니다. 같은 연구는 해변을 대상으로 한 치안 정책 ‘여름 작전(Operação Verão)’이 흑인과 교외 청년의 이동에 크게 영향을 준다고 분석했습니다(Gomes, 2025). 이번 검문을 옹호한 시장 보좌관은 해변에서 “길에 있는 모든 것을 훔치는 짐승 떼”를 보는 데 지쳤다고 썼다가 글을 지웠습니다. 노예제를 연구하는 역사학자 이탕 크루스는 “누가 소비하고 누가 시중드는지, 누가 체포되고 누가 체포를 명령하는지 보라”며, 브라질 엘리트가 여전히 어떤 공간은 자기들만의 것이라고 믿는다고 말했습니다(Rogero, 2026). 연구는 관광 이미지와 해변 치안을 같은 도시 만들기의 일부로 읽고, 크루스는 해변에서 누가 서비스를 받고 누가 붙잡히는지를 근거로 듭니다."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "리우데자네이루",
+    "코파카바나",
+    "해변 접근",
+    "인종 분리",
+    "검문",
+    "브라질"
+   ],
+   "curriculum": [
+    {
+     "code": "10통사2-02-03",
+     "gloss": "사회·공간 불평등과 정의로운 사회"
+    }
+   ],
+   "geo": {
+    "lat": -22.9711,
+    "lon": -43.1822,
+    "label": "브라질 리우데자네이루 코파카바나 해변"
+   },
+   "topic_key": "rio-beach-checkpoints-race-mobility",
+   "references": [
+    {
+     "id": "o-gd",
+     "author": "Tiago Rogero",
+     "date": "2026-12-19",
+     "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
+     "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+     "kind": "news",
+     "short_label": "Rogero, 2026",
+     "apa": "Rogero, T. (2026, December 19). Rio beaches’ zero-tolerance operation ’targeting Black and poor people’. The Guardian."
+    },
+    {
+     "id": "o-bdf",
+     "author": "Brasil de Fato",
+     "date": "2026-12-13",
+     "title": "Prefeitura do Rio inicia revistas nas praias sob questionamento do MPF",
+     "url": "https://www.brasildefato.com.br/2026/12/13/prefeitura-do-rio-inicia-revistas-nas-praias-sob-questionamento-do-mpf/",
+     "kind": "news",
+     "short_label": "Brasil de Fato, 2026",
+     "apa": "Brasil de Fato. (2026, 13 de dezembro). Prefeitura do Rio inicia revistas nas praias sob questionamento do MPF. Brasil de Fato."
+    },
+    {
+     "id": "o-ddr",
+     "author": "Victor Serra",
+     "date": "2026-12-11",
+     "title": "Praias do Rio terão controle de acesso, com revistas e gradis, durante o verão",
+     "url": "https://diariodorio.com/ordem-publica/2026/12/11/praias-do-rio-terao-controle-de-acesso-com-revistas-e-gradis-durante-o-verao.html",
+     "kind": "news",
+     "short_label": "Serra, 2026",
+     "apa": "Serra, V. (2026, 11 de dezembro). Praias do Rio terão controle de acesso, com revistas e gradis, durante o verão. Diário do Rio."
+    },
+    {
+     "id": "o-cdm",
+     "author": "Adriano Araújo",
+     "date": "2026-12-14",
+     "title": "Operação Tolerância Zero nas praias faz 130 abordagens e um homem é detido no primeiro dia",
+     "url": "https://www.correiodamanha.com.br/rio-de-janeiro/2026/12/343269-operacao-tolerancia-zero-nas-praias-faz-130-abordagens-e-um-homem-e-detido-no-primeiro-dia.html",
+     "kind": "news",
+     "short_label": "Araújo, 2026",
+     "apa": "Araújo, A. (2026, 14 de dezembro). Operação Tolerância Zero nas praias faz 130 abordagens e um homem é detido no primeiro dia. Correio da Manhã."
+    },
+    {
+     "id": "o-gv",
+     "author": "Taisa Sganzerla",
+     "date": "2015-08-28",
+     "title": "Brazilian Police Are Preventing Poor Black Teens From Visiting Rio's Upscale Beaches",
+     "url": "https://globalvoices.org/2015/08/28/brazilian-police-are-preventing-poor-black-teens-from-visiting-rios-upscale-beaches/",
+     "kind": "news",
+     "short_label": "Sganzerla, 2015",
+     "apa": "Sganzerla, T. (2015, August 28). Brazilian Police Are Preventing Poor Black Teens From Visiting Rio's Upscale Beaches. Global Voices."
+    },
+    {
+     "id": "o-gomes",
+     "author": "Caroline Gonçalves Coutinho Gomes",
+     "date": "2025-12-19",
+     "title": "Rio de Janeiro in the racialized (inter)national circuit of tourism: the “Marvelous City” built on regimes of (im)mobility",
+     "url": "https://ojs.ufgd.edu.br/moncoes/en/article/view/19297",
+     "kind": "research",
+     "short_label": "Gomes, 2025",
+     "apa": "Gomes, C. G. C. (2025). Rio de Janeiro in the racialized (inter)national circuit of tourism: the “Marvelous City” built on regimes of (im)mobility [O Rio de Janeiro no circuito (inter)nacional racializado do turismo]. Monções: Revista de Relações Internacionais da UFGD, 14(28), 143-166."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-jangsaengpo-whale-meat-restaurants-decline",
+   "region": "국내",
+   "target_country": "KR",
+   "category": "문화지리학",
+   "title": "방문객은 180만 명으로 늘었는데, 장생포 고래고기 식당은 왜 6곳만 남았을까요?",
+   "journal": "경향신문 · 2026-12-21",
+   "researchers": "이우사",
+   "source": {
+    "name": "경향신문",
+    "url": "https://www.khan.co.kr/article/202612210600071",
+    "date": "2026-12-21",
+    "language": "ko",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "한 마리에 무려 1억원, 울산 ‘고래고기’는 옛말···사라지는 장생포 고래고기 식당들",
+    "author": "이우사",
+    "date_kind": "updated"
+   },
+   "summary": "울산 장생포 ‘고래고기 거리’에는 2015년 20곳 넘던 고래고기 식당이 6곳 남았습니다. 1986년 고래잡이 금지 뒤 그물에 걸린 고래 등만 팔 수 있어 고래고기를 구하기 어려워졌고, 한 마리 낙찰가는 몇 년 전 7000만~8000만 원에서 1억 원 이상으로 올랐습니다. 식당들은 비싸다는 인식 때문에 판매가를 쉽게 올리지 못합니다. 같은 해 고래문화특구 방문객은 180만 명으로 2008년 지정 뒤 가장 많았습니다(이우사, 2026).",
+   "body": [
+    {
+     "h": "1㎞ 고래고기 거리에 남은 여섯 곳",
+     "p": "울산 장생포 고래박물관에서 장생포초등학교까지 약 1㎞ 구간은 ‘고래고기 거리’로 불립니다. 2015년 한국관광공사가 이 거리를 음식테마거리로 지정할 때 20곳이 넘던 고래고기 식당은 이달 16일 6곳이 남았고, 그 가운데 고래고기만 파는 전문점은 4곳입니다. 전문점이 있던 자리에는 횟집과 카페, 국밥집, 중국집이 들어섰습니다(이우사, 2026). 2018년 8월에도 한 식당 주인은 대로변 14~15곳이던 고래고깃집이 8~9곳만 남았다고 말했고, 그날 거리에서 장사가 가장 잘되는 곳은 토스트 가게와 분식점, 프랜차이즈 커피점이었습니다(류인하, 2018). 8년 사이 두 번의 현장 취재에서 같은 거리의 고래고기 식당은 계속 줄고, 그 자리를 다른 음식점이 채웠습니다."
+    },
+    {
+     "h": "포경 기지에서 혼획 고래를 사는 항구로",
+     "p": "장생포는 1970년대까지 포경선 20척 넘게 드나들던 포경 전진기지였고, 동해안 한류와 난류가 만나는 울산 앞바다에는 고래가 많았습니다. 1986년 고래잡이가 금지된 뒤로는 그물에 우연히 걸린 고래(혼획) 등만 식용으로 팔 수 있어 고래고기를 구하는 일 자체가 어려워졌습니다(이우사, 2026). 2011년 1월 고래유통증명제가 시행되자 불법으로 잡은 고래가 식당으로 흘러드는 길이 막혔습니다. 그해 1~3월 혼획 고래는 155마리로 1년 전 같은 기간 261마리보다 줄었고, 혼획 고래 값은 2~3배 올라 울산·포항·마산 등 동남해안 200여 곳 고래고기 식당에 비상이 걸렸습니다(백승목, 2011). 수협 등을 통해 팔 수 있는 밍크고래 혼획은 연평균 약 60마리이고, 최근 5년간 수협에 위판된 밍크고래 328건의 평균 가격은 마리당 4671만 원이었습니다(곽시형, 2024). 한 해 수십 마리만 합법으로 나오는 고래를 동남해안의 식당들이 경매로 나눠 사는 구조입니다."
+    },
+    {
+     "h": "1억 원 낙찰가와 12만~15만 원 접시",
+     "p": "장생포에서 고래고기 식당을 하는 김명자 씨(70)는 몇 년 전까지 한 마리에 7000만~8000만 원에 낙찰되던 고래가 지금은 1억 원 이상이라고 말합니다. 낙찰가가 올라도 고래고기가 비싸다는 인식 때문에 판매가를 쉽게 올리지 못하며, 모듬 한 접시는 대자 기준 12만~15만 원에 팔립니다(이우사, 2026). 2018년에 곧 문을 닫겠다던 한 식당 주인은 2009~2010년 3만~4만 원이던 밍크고래 한 상자가 12만 원이 되어 남는 것이 없다고 했습니다. 현지인은 비싼 값 때문에 전문점에 가지 않았고, 서울에서 온 관광객은 낯선 음식이라 고래고기를 먹을 생각이 없었다고 말했습니다(류인하, 2018). 사들이는 값은 오르는데 접시 값은 따라 올리지 못하고, 지역 주민과 젊은 관광객은 찾지 않는 데서 식당 주인들이 말하는 ‘남지 않는 장사’가 생깁니다."
+    },
+    {
+     "h": "180만 명이 찾는 유료 시설 7곳",
+     "p": "고래고기 상권이 명맥만 잇는 사이 고래문화특구 방문객은 올해 180만 명으로 2008년 특구 지정 뒤 가장 많았습니다(이우사, 2026). 이 숫자는 고래박물관, 고래생태체험관, 퇴역 군함 울산함, 고래문화마을, 고래바다여행선, 웰리키즈랜드, 모노레일 등 유료 시설 일곱 곳의 입장객을 더한 것입니다. 밤에는 SK의 기름 저장탱크에 미디어아트를 비추는 ‘장생포 라이트’와 토요일 불꽃놀이가 열리고, 올해는 카트 체험장 등 세 시설이 새로 문을 열었습니다(Park, 2026). 체험 시설이 늘면서 특구 방문객은 2022년부터 5년 연속 100만 명을 넘었습니다(이우사, 2026). 연안 관광객 1,599명을 조사한 연구에서는 고래관광에서 얻는 편익이 1인당 약 15,970원으로 추정됐고, 연구진은 고래관광이 고래고기를 직접 먹는 일의 대안이 될 수 있다고 봤습니다(김지수 외, 2022). 그물에 걸린 고래만 팔 수 있어 고래고기를 구하기 어렵고 값이 비싸지자 찾는 사람이 줄었고, 식당 주인 김명자 씨는 그래서 식당들이 하나둘 문을 닫았다고 말합니다. 늘어난 방문객 180만 명은 고래박물관과 고래바다여행선 같은 유료 시설 일곱 곳의 입장객을 더한 숫자입니다."
+    },
+    {
+     "h": "서민 안주에서 추억의 별미로",
+     "p": "울산에서는 고래고기를 포경 역사를 담은 향토 음식문화로 받아들이지만, 접할 기회가 줄면서 추억의 음식이자 별미로 보는 시각도 많습니다. 장생포 토박이 이병철 씨(60)는 고래고기가 퇴근 뒤 동료들과 소주 한잔을 하며 하루의 고단함을 풀던 서민 음식이었다고 말했습니다(이우사, 2026). 2018년 일흔한 살이던 주민 박병오 씨는 1970~80년대 초 장생포 노점에서 고래고기를 도시락이 안 닫힐 만큼 담아 팔았고, 좋은 고기는 5000원, 남은 것을 모으면 1000원이었다고 기억했습니다(류인하, 2018). 1000원어치 도시락이던 음식이 지금은 한 접시 12만 원이 넘는 별미가 되면서, 고래를 보러 오는 사람은 늘어도 고래고기를 먹으러 오는 사람은 줄었습니다."
+    }
+   ],
+   "talk": "",
+   "tags": [
+    "장생포",
+    "울산 남구",
+    "고래문화특구",
+    "고래고기",
+    "혼획",
+    "포경"
+   ],
+   "curriculum": [
+    {
+     "code": "12한탐02-02",
+     "gloss": "핫 플레이스의 특징과 생성과정"
+    }
+   ],
+   "geo": {
+    "lat": 35.5085,
+    "lon": 129.3845,
+    "label": "울산 남구 장생포 고래문화특구"
+   },
+   "topic_key": "jangsaengpo-whale-meat-restaurants-decline",
+   "references": [
+    {
+     "id": "k-khan",
+     "author": "이우사",
+     "date": "2026-12-21",
+     "title": "한 마리에 무려 1억원, 울산 ‘고래고기’는 옛말···사라지는 장생포 고래고기 식당들",
+     "url": "https://www.khan.co.kr/article/202612210600071",
+     "kind": "news",
+     "short_label": "이우사, 2026",
+     "apa": "이우사. (2026, 12월 21일). 한 마리에 무려 1억원, 울산 ‘고래고기’는 옛말···사라지는 장생포 고래고기 식당들. 경향신문."
+    },
+    {
+     "id": "k-ryu",
+     "author": "류인하",
+     "date": "2018-08-18",
+     "title": "그 많던 고래고기 식당은 어디로 갔나",
+     "url": "https://www.khan.co.kr/article/201808181448001",
+     "kind": "news",
+     "short_label": "류인하, 2018",
+     "apa": "류인하. (2018, 8월 18일). 그 많던 고래고기 식당은 어디로 갔나. 경향신문."
+    },
+    {
+     "id": "k-baek",
+     "author": "백승목",
+     "date": "2011-05-11",
+     "title": "고래 불법포획 원천봉쇄, 고깃값 ‘금값’",
+     "url": "https://www.khan.co.kr/article/201105112226205",
+     "kind": "news",
+     "short_label": "백승목, 2011",
+     "apa": "백승목. (2011, 5월 11일). 고래 불법포획 원천봉쇄, 고깃값 ‘금값’. 경향신문."
+    },
+    {
+     "id": "k-kwak",
+     "author": "곽시형",
+     "date": "2024-09-28",
+     "title": "'바다의 로또' 밍크고래 8번 잡은 어선…\"혼획 빙자 불법포획 막아야\"",
+     "url": "https://news.tf.co.kr/read/ogmeta/2137192.htm",
+     "kind": "news",
+     "short_label": "곽시형, 2024",
+     "apa": "곽시형. (2024, 9월 28일). '바다의 로또' 밍크고래 8번 잡은 어선…\"혼획 빙자 불법포획 막아야\". 더팩트."
+    },
+    {
+     "id": "k-park",
+     "author": "Dong-soon Park",
+     "date": "2026-12-14",
+     "title": "Jangsaengpo Whale Culture Special Zone tops 1.8 million visitors this year",
+     "url": "https://biz.heraldcorp.com/article/10968221",
+     "kind": "news",
+     "short_label": "Park, 2026",
+     "apa": "Park, D. (2026, December 14). Jangsaengpo Whale Culture Special Zone tops 1.8 million visitors this year. The Herald Business."
+    },
+    {
+     "id": "k-kim",
+     "author": "김지수, 김남희, 오치옥",
+     "date": "2022-06-30",
+     "title": "조건부가치측정법을 이용한 고래자원 보전의 대안으로서 고래관광 가치 추정 연구",
+     "url": "https://koreascience.kr/article/JAKO202222960343617.page",
+     "kind": "research",
+     "short_label": "김지수 외, 2022",
+     "apa": "김지수, 김남희, 오치옥. (2022). 조건부가치측정법을 이용한 고래자원 보전의 대안으로서 고래관광 가치 추정 연구. 수산경영론집, 53(2), 42-57."
+    }
+   ]
+  }
+ ]
+}
