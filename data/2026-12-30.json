@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-30",
+ "format": "daily_deep",
+ "articles": [
+  {
+   "id": "2026-12-30-gochang-snowfall",
+   "region": "국내",
+   "target_country": "KR",
+   "category": "기후학",
+   "title": "성탄 연휴에 전북 고창에는 어떻게 46.8cm의 눈이 쌓였고, 무엇이 피해를 입었을까요?",
+   "summary": "성탄 연휴 사흘 동안 전북 고창군 상하면에 46.8cm의 눈이 쌓였습니다. 기상청은 중국 북부의 찬 공기가 상대적으로 따뜻한 서해상을 지나며 만든 눈구름대가 들어왔다고 설명했습니다(남윤정, 2026). 고창에서는 45농가의 비닐하우스 82동과 축사 3동이 피해를 봤고 주민 3명이 대피했습니다(장재혁, 2026).",
+   "body": [
+    {
+     "h": "고창 상하면 46.8cm, 부안 변산 28.2cm",
+     "p": "성탄 연휴인 25일부터 27일까지 눈이 가장 많이 쌓인 곳은 전북 고창군 상하면으로 46.8cm를 기록했습니다. 충남 보령 외연도 39.2cm, 전남 함평 월야 31.2cm, 광주 광산구 30.5cm, 영광군 29.9cm, 부안 변산 28.2cm가 뒤를 이었습니다(남윤정, 2026). 군산 앞바다의 어청도에도 25cm가 쌓였습니다(장재혁, 2026). 많은 눈이 내린 곳은 충남에서 전남까지 서해를 낀 지역에 줄지어 있습니다."
+    },
+    {
+     "h": "따뜻한 서해를 건너온 찬 공기",
+     "p": "기상청은 중국 북부의 찬 공기가 상대적으로 따뜻한 서해상을 지나며 만든 눈구름대가 들어와 폭설이 내렸다고 설명했습니다(남윤정, 2026). 호남에 내리는 눈은 대부분 시베리아 고기압의 영향을 받습니다. 북서 계절풍을 바로 맞는 서해안과 노령산맥 서쪽 비탈에 눈이 많고, 산맥 너머 남해안으로 갈수록 줄어듭니다. 해안에서 내륙 평야로 가면 눈이 줄었다가, 공기가 산지를 만나 강제로 올라가는 곳에서 다시 늘어납니다(이승호·천재호, 2003). 서해에서 떨어진 장흥과 완도는 목포와 해남보다 눈이 적은 지역으로 나뉩니다(이승호·이경미, 2006). 서해와의 거리, 바람을 맞는 방향, 산지의 위치에 따라 호남 안에서도 쌓이는 눈이 달라집니다."
+    },
+    {
+     "h": "대설 신고 12건 중 11건이 들어온 고창",
+     "p": "눈이 짧은 시간에 몰린 고창에서는 28일 오전까지 45농가의 비닐하우스 82동과 축사 3동이 피해를 봤습니다. 주거용 비닐하우스 2동에 머물던 주민 3명은 붕괴 위험 때문에 대피했습니다(장재혁, 2026). 전북소방본부에 들어온 대설 신고 12건 가운데 11건도 고창에 몰렸습니다. 공음·무장·아산·해리면 일대에서는 눈길에 갇힌 차량 6대의 탑승객이 구조됐습니다(남윤정, 2026). 중국 북부의 찬 공기가 상대적으로 따뜻한 서해를 지나며 만든 눈구름이 들어와 고창 상하면에 사흘 동안 46.8cm의 눈을 쌓았고, 고창에서는 비닐하우스 82동과 축사 3동이 피해를 보고 차량 6대가 눈길에 고립됐습니다."
+    },
+    {
+     "h": "새해 첫날 밤에 다시 예보된 눈구름",
+     "p": "눈이 쌓인 전북 서해안에서는 뱃길도 막혔습니다. 군산~개야도, 부안 격포~위도 등 연안여객선 항로 5곳이 모두 멈췄고 어선 2995척이 항구로 피했습니다. 군산·부안·고창 등 6개 시·군에서는 마을제설반이 골목길을 치우고 비닐하우스의 눈을 털었습니다(고석중, 2026). 새해 첫날 밤부터 2일 아침 사이에는 충남과 전라 서해안에서 찬 공기와 상대적으로 따뜻한 해수면의 온도 차로 눈구름대가 다시 발달할 수 있다는 예보가 나왔습니다(이태영, 2026)."
+    }
+   ],
+   "tags": [
+    "고창",
+    "폭설",
+    "서해안",
+    "북서 계절풍",
+    "비닐하우스"
+   ],
+   "geo": {
+    "lat": 35.45,
+    "lon": 126.49,
+    "label": "전북 고창군 상하면"
+   },
+   "topic_key": "gochang-christmas-snowfall-yellow-sea",
+   "journal": "서울경제 · 2026-12-28",
+   "researchers": "남윤정",
+   "source": {
+    "name": "서울경제",
+    "url": "https://m.sedaily.com/article/20131534",
+    "date": "2026-12-28",
+    "language": "ko",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "한 번에 눈 46cm 쏟아졌다…주말 밖에 놀러 갔다가 폭설에 갇힌 사람들",
+    "author": "남윤정",
+    "date_kind": "published"
+   },
+   "talk": "",
+   "curriculum": [
+    {
+     "code": "9사(지리)08-03",
+     "gloss": "자연재해 특성과 피해 최소화"
+    }
+   ],
+   "references": [
+    {
+     "id": "d-sed",
+     "author": "남윤정",
+     "date": "2026-12-28",
+     "title": "한 번에 눈 46cm 쏟아졌다…주말 밖에 놀러 갔다가 폭설에 갇힌 사람들",
+     "url": "https://m.sedaily.com/article/20131534",
+     "kind": "news",
+     "short_label": "남윤정, 2026",
+     "apa": "남윤정. (2026, 12월 28일). 한 번에 눈 46cm 쏟아졌다…주말 밖에 놀러 갔다가 폭설에 갇힌 사람들. 서울경제."
+    },
+    {
+     "id": "d-nm",
+     "author": "장재혁",
+     "date": "2026-12-28",
+     "title": "악몽 된 ‘화이트 크리스마스’…폭설·강풍에 농축산 시설 피해 속출",
+     "url": "https://www.nongmin.com/article/20261228500489",
+     "kind": "news",
+     "short_label": "장재혁, 2026",
+     "apa": "장재혁. (2026, 12월 28일). 악몽 된 ‘화이트 크리스마스’…폭설·강풍에 농축산 시설 피해 속출. 농민신문."
+    },
+    {
+     "id": "d-p1",
+     "author": "이승호, 천재호",
+     "date": "2003-06-01",
+     "title": "시베리아 고기압 확장시 호남 지방의 강설 분포 - 노령 산맥 서사면 지역을 중심으로 -",
+     "url": "https://koreascience.kr/article/JAKO200311921715338.page",
+     "kind": "research",
+     "short_label": "이승호·천재호, 2003",
+     "apa": "이승호, 천재호. (2003). 시베리아 고기압 확장시 호남 지방의 강설 분포 - 노령 산맥 서사면 지역을 중심으로 -. 대한지리학회지, 38(2), 173–183."
+    },
+    {
+     "id": "d-p2",
+     "author": "이승호, 이경미",
+     "date": "2006-09-01",
+     "title": "호남 지방의 국지적 강설 분포와 그 차이의 원인에 관한 연구",
+     "url": "https://koreascience.kr/article/JAKO200634742900667.page",
+     "kind": "research",
+     "short_label": "이승호·이경미, 2006",
+     "apa": "이승호, 이경미. (2006). 호남 지방의 국지적 강설 분포와 그 차이의 원인에 관한 연구. 대한지리학회지, 41(4), 457–469."
+    },
+    {
+     "id": "d-fn",
+     "author": "고석중",
+     "date": "2026-12-28",
+     "title": "사흘간 최대 46.8㎝ 눈 폭탄…전북 서해안 '하우스 무너지고 뱃길 끊겨'",
+     "url": "https://www.fnnews.com/news/202612280805340852",
+     "kind": "news",
+     "short_label": "고석중, 2026",
+     "apa": "고석중. (2026, 12월 28일). 사흘간 최대 46.8㎝ 눈 폭탄…전북 서해안 '하우스 무너지고 뱃길 끊겨'. 뉴시스(파이낸셜뉴스 게재)."
+    },
+    {
+     "id": "d-nw",
+     "author": "이태영",
+     "date": "2026-12-27",
+     "title": "제주·전북 폭설에 사고 속출…월요일 수도권 출근길도 눈 비상",
+     "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103915",
+     "kind": "news",
+     "short_label": "이태영, 2026",
+     "apa": "이태영. (2026, 12월 27일). 제주·전북 폭설에 사고 속출…월요일 수도권 출근길도 눈 비상. 뉴시안."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-niger-mahamid-expulsion",
+   "region": "해외",
+   "target_country": "NE",
+   "category": "인구지리학",
+   "title": "니제르에서 쫓겨난 마하미드 아랍인은 어디로 갔고, 나이지리아 국경 주민들은 왜 둘로 갈렸을까요?",
+   "summary": "니제르 당국이 마하미드 아랍인에게 12월 31일까지 떠나라고 명령해 1만5000~2만 명이 나이지리아로 간 것으로 전해졌습니다(Allais, 2026). 나이지리아는 국경 통로 일부를 닫겠다고 발표했고, 요베주 주민들은 보안을 강화하자는 쪽과 친척·장사로 이어진 길을 지키자는 쪽으로 나뉘었습니다(Ngulde, 2026a).",
+   "body": [
+    {
+     "h": "12월 31일까지 떠나라는 명령",
+     "p": "니제르 당국은 마하미드 아랍인에게 2026년 12월 31일까지 나라를 떠나라고 명령했습니다. 마하미드는 수단 다르푸르에서 차드와 니제르에 걸친 사헬 중부에 살며 대부분 낙타를 길러 생계를 잇습니다. 니제르 내무장관은 10월 7일 이들만 이용하는 학교와 우물을 닫고 신분 서류를 거두라고 지시했습니다. 정부는 이들이 무장단체와 연결돼 있고 땅과 자원에 부담을 준다고 주장합니다. 마하미드 지도자들은 이를 부인하며 이름과 증거를 대라고 요구했습니다(Allais, 2026). 마하미드는 남동부 디파 지역뿐 아니라 진데르에도 살고 있습니다(Ngulde, 2026a)."
+    },
+    {
+     "h": "찻삯 100만 나이라를 내고 닿은 요베주",
+     "p": "니제르를 떠난 사람 가운데 1만5000~2만 명은 나이지리아로, 1000명쯤은 차드로 간 것으로 전해졌습니다(Allais, 2026). 나이지리아 요베주 구루의 학교에 머무는 슈아이부 다히르 이브라힘은 전에 5만~7만 나이라이던 찻삯으로 100만 나이라를 냈다고 말했습니다. 요베주 조사에서는 도착한 사람 대부분이 물과 잠자리가 부족한 임시 거처나 빈터에 머물고 있었습니다(Ngulde, 2026b). 60세 파티마 압둘카림은 옷과 그릇, 매트리스를 두고 왔다고 했습니다. 국제인권단체 휴먼라이츠워치는 다른 나라 국적을 인정받지 못한 사람은 무국적자가 될 수 있다고 경고했습니다(Africanews & AP, 2026)."
+    },
+    {
+     "h": "혼인과 장사로 이어진 국경 마을",
+     "p": "나이지리아 정부는 마하미드가 들어온 뒤 니제르와 통하는 국경 통로 일부를 닫겠다고 발표했습니다. 게이담 주민 우마르 불라마는 마하미드의 친척이 전부터 이 마을에 살았다고 말합니다. 그가 어림한 게이담과 니제르 마이네소로아 사이의 거리는 35~42km입니다. 카남마에서는 통로가 하루 닫히자 음식 장수들이 음식을 팔지 못했습니다. 반면 유수파리의 키아리 바바카카는 국경에 오래전부터 빈틈이 많았다며 보안 인력을 늘려야 한다고 주장합니다(Ngulde, 2026a). 니제르에서 쫓겨난 마하미드 아랍인은 대부분 국경 너머 나이지리아로 갔고, 요베주 주민들은 치안이 불안하니 국경을 더 지키자는 쪽과 혼인과 장사로 이어진 길을 막지 말자는 쪽으로 갈렸습니다."
+    },
+    {
+     "h": "2006년에는 며칠 만에 중단된 추방",
+     "p": "마하미드가 니제르에 자리를 잡기 시작한 것은 1970~1980년대로, 많은 사람이 차드의 가뭄과 무력 충돌을 피해 왔습니다. 나이지리아·차드와 맞닿은 디파 지역에서는 부족한 물과 방목지를 두고 이웃 공동체와 충돌하기도 했습니다(Ngulde, 2026b). 니제르 정부는 2006년에도 이들을 차드로 보내려다 이웃 나라들이 반대하자 며칠 만에 중단했습니다. 그때도 정부는 불법 무기와 낙타가 마시는 물을 문제로 삼았습니다(News Agencies, 2006). 스무 해 전에는 계획에서 멈췄던 추방이 이번에는 실제 이동으로 이어졌습니다."
+    }
+   ],
+   "tags": [
+    "니제르",
+    "나이지리아",
+    "마하미드 아랍인",
+    "강제 이주",
+    "국경"
+   ],
+   "geo": {
+    "lat": 12.89,
+    "lon": 11.93,
+    "label": "나이지리아 요베주 게이담"
+   },
+   "topic_key": "niger-mahamid-arab-expulsion-yobe-border",
+   "journal": "Al Jazeera · 2026-12-30",
+   "researchers": "Adamu Aliyu Ngulde",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border",
+    "date": "2026-12-30",
+    "language": "en",
+    "doi": null,
+    "canonical_kind": "sourced_summary"
+   },
+   "starting_article": {
+    "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+    "author": "Adamu Aliyu Ngulde",
+    "date_kind": "published"
+   },
+   "talk": "",
+   "curriculum": [
+    {
+     "code": "12세지03-01",
+     "gloss": "국제 이주가 지역에 미치는 영향"
+    }
+   ],
+   "references": [
+    {
+     "id": "o-aj",
+     "author": "Adamu Aliyu Ngulde",
+     "date": "2026-12-30",
+     "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+     "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border",
+     "kind": "news",
+     "short_label": "Ngulde, 2026a",
+     "apa": "Ngulde, A. A. (2026a, December 30). Mahamid Arabs fleeing Niger raise tensions along Nigeria border. Al Jazeera."
+    },
+    {
+     "id": "o-na",
+     "author": "Laurent Allais",
+     "date": "2026-12-28",
+     "title": "Niger expels Mahamid Arabs",
+     "url": "https://newafricanmagazine.com/politics/inside-africa/niger-expels-mahamid-arabs",
+     "kind": "news",
+     "short_label": "Allais, 2026",
+     "apa": "Allais, L. (2026, December 28). Niger expels Mahamid Arabs. New African."
+    },
+    {
+     "id": "o-aj21",
+     "author": "Adamu Aliyu Ngulde",
+     "date": "2026-12-21",
+     "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+     "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria",
+     "kind": "news",
+     "short_label": "Ngulde, 2026b",
+     "apa": "Ngulde, A. A. (2026b, December 21). Why Mahamid Arabs are fleeing Niger for Nigeria. Al Jazeera."
+    },
+    {
+     "id": "o-an",
+     "author": "Rédaction Africanews, AP",
+     "date": "2026-12-29",
+     "title": "Expelled Arabs race from Niger as borders close, deadline looms",
+     "url": "https://www.africanews.com/2026/12/29/expelled-arabs-race-from-niger-as-borders-close-deadline-looms/",
+     "kind": "news",
+     "short_label": "Africanews & AP, 2026",
+     "apa": "Africanews & AP. (2026, December 29). Expelled Arabs race from Niger as borders close, deadline looms. Africanews."
+    },
+    {
+     "id": "o-aj06",
+     "author": "News Agencies",
+     "date": "2006-10-28",
+     "title": "Niger halts plans to deport Arabs",
+     "url": "https://www.aljazeera.com/news/2006/10/28/niger-halts-plans-to-deport-arabs",
+     "kind": "news",
+     "short_label": "News Agencies, 2006",
+     "apa": "News Agencies. (2006, October 28). Niger halts plans to deport Arabs. Al Jazeera."
+    }
+   ]
+  }
+ ]
+}
